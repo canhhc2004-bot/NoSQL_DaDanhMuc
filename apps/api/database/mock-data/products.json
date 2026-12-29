@@ -1,0 +1,2048 @@
+[
+    {
+        "_id":  "prd_01",
+        "name":  "ASUS ROG Zephyrus G16 (2026) OLED RTX 5070 Ti",
+        "slug":  "asus-rog-zephyrus-g16-2026-oled",
+        "sku":  "ROG-G16-2026",
+        "price":  24990000,
+        "original_price":  31990000,
+        "stock":  15,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_gaming",
+                             "cat_gaming_laptop",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Siêu phẩm Laptop Gaming mỏng nhẹ màn hình ROG Nebula OLED 240Hz, vi xử lý AI thế hệ mới cùng GPU RTX 5070 Ti, phù hợp cho cả game thủ chuyên nghiệp lẫn nhà sáng tạo nội dung.",
+        "attributes":  {
+                           "brand":  "ASUS ROG",
+                           "cpu":  "Intel Core Ultra 9 285H",
+                           "ram":  "32GB LPDDR5X",
+                           "storage":  "1TB PCIe 4.0 SSD",
+                           "display":  "16 inch 2.5K OLED 240Hz"
+                       },
+        "created_at":  "2026-02-01T10:00:00.000Z"
+    },
+    {
+        "_id":  "prd_02",
+        "name":  "MacBook Pro 14 inch M4 Pro 24GB/512GB Space Black",
+        "slug":  "macbook-pro-14-m4-pro",
+        "sku":  "MBP-14-M4P",
+        "price":  22990000,
+        "original_price":  25990000,
+        "stock":  22,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_office"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Hiệu năng vượt trội với chip Apple M4 Pro, màn hình Liquid Retina XDR sắc nét và thời lượng pin lên đến 22 giờ cho công việc lập trình, thiết kế đồ họa chuyên sâu.",
+        "attributes":  {
+                           "brand":  "Apple",
+                           "cpu":  "Apple M4 Pro 12-core",
+                           "ram":  "24GB Unified Memory",
+                           "storage":  "512GB SSD",
+                           "display":  "14.2 inch Liquid Retina XDR"
+                       },
+        "created_at":  "2026-02-03T11:30:00.000Z"
+    },
+    {
+        "_id":  "prd_03",
+        "name":  "Tai nghe chống ồn Sony WH-1000XM6 Wireless",
+        "slug":  "tai-nghe-sony-wh-1000xm6",
+        "sku":  "SONY-XM6-BLK",
+        "price":  1490000,
+        "original_price":  1990000,
+        "stock":  40,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Tai nghe chống ồn chủ động ANC hàng đầu thế giới, âm thanh Hi-Res Audio LDAC, đàm thoại AI lọc gió tuyệt đối cho dân văn phòng và người hay di chuyển.",
+        "attributes":  {
+                           "brand":  "Sony",
+                           "battery":  "36 giờ (ANC On)",
+                           "connectivity":  "Bluetooth 5.4, Multipoint",
+                           "weight":  "250g"
+                       },
+        "created_at":  "2026-02-05T14:15:00.000Z"
+    },
+    {
+        "_id":  "prd_04",
+        "name":  "Bàn phím cơ không dây Keychron Q1 Max Custom Nhôm CNC",
+        "slug":  "ban-phim-co-keychron-q1-max",
+        "sku":  "KC-Q1MAX-GTR",
+        "price":  890000,
+        "original_price":  1190000,
+        "stock":  18,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories",
+                             "cat_office",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1595225476474-87563907a212?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Bàn phím cơ khung nhôm CNC nguyên khối, cấu trúc Gasket Mount êm ái, hỗ trợ kết nối 3 mode (2.4GHz / Bluetooth / Type-C) vừa gõ văn phòng cực sướng vừa chiến game độ trễ 1000Hz.",
+        "attributes":  {
+                           "brand":  "Keychron",
+                           "layout":  "75% (81 phím)",
+                           "switch":  "Gateron Jupiter Banana (Tactile)",
+                           "case":  "Nhôm 6063 CNC nguyên khối"
+                       },
+        "created_at":  "2026-02-08T09:20:00.000Z"
+    },
+    {
+        "_id":  "prd_05",
+        "name":  "Chuột không dây Logitech MX Master 4S Ergonomic",
+        "slug":  "chuot-logitech-mx-master-4s",
+        "sku":  "LOGI-MX4S",
+        "price":  399000,
+        "original_price":  520000,
+        "stock":  55,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Chuột công thái học chuẩn mực cho lập trình viên và designer. Con lăn vô cực MagSpeed siêu êm, cảm biến Darkfield 8000 DPI chạy trên cả mặt kính.",
+        "attributes":  {
+                           "brand":  "Logitech",
+                           "sensor":  "Darkfield 8000 DPI",
+                           "clicks":  "Quiet Click giảm 90% tiếng ồn",
+                           "battery":  "Lên đến 70 ngày"
+                       },
+        "created_at":  "2026-02-10T16:00:00.000Z"
+    },
+    {
+        "_id":  "prd_06",
+        "name":  "iPhone 17 Pro Max 256GB Titan Tự Nhiên",
+        "slug":  "iphone-17-pro-max-256gb",
+        "sku":  "IP17PM-256-TITAN",
+        "price":  5990000,
+        "original_price":  6790000,
+        "stock":  30,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Khung viền Titan siêu bền nhẹ, chip A19 Pro 3nm thế hệ mới, cụm 3 camera 48MP ProRAW quay video 4K 120fps Dolby Vision chuyên nghiệp.",
+        "attributes":  {
+                           "brand":  "Apple",
+                           "chip":  "Apple A19 Pro",
+                           "storage":  "256GB NVMe",
+                           "display":  "6.9 inch Super Retina XDR 120Hz"
+                       },
+        "created_at":  "2026-02-14T08:45:00.000Z"
+    },
+    {
+        "_id":  "prd_07",
+        "name":  "Chuột Gaming Razer Viper V3 Pro Siêu Nhẹ 54g",
+        "slug":  "chuot-gaming-razer-viper-v3-pro",
+        "sku":  "RZ-VIPER-V3P",
+        "price":  549000,
+        "original_price":  749000,
+        "stock":  25,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Được thiết kế cùng các tuyển thủ Esports vô địch thế giới, trọng lượng siêu nhẹ chỉ 54g cùng đầu thu HyperPolling 8000Hz không độ trễ.",
+        "attributes":  {
+                           "brand":  "Razer",
+                           "weight":  "54g",
+                           "polling_rate":  "8000Hz HyperPolling Wireless",
+                           "sensor":  "Focus Pro 35K Optical Gen-2"
+                       },
+        "created_at":  "2026-02-18T12:10:00.000Z"
+    },
+    {
+        "_id":  "prd_08",
+        "name":  "Ghế Công Thái Học Sihoo Doro C300 Pro Lưới Cloud Mesh",
+        "slug":  "ghe-cong-thai-hoc-sihoo-doro-c300-pro",
+        "sku":  "SIHOO-C300P",
+        "price":  1390000,
+        "original_price":  1890000,
+        "stock":  12,
+        "category_ids":  [
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_gaming",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Tựa lưng tự động thích ứng theo chuyển động cột sống, kê tay 6D đồng bộ ngả lưng, lưới thoáng khí cao cấp giúp ngồi làm việc hoặc chơi game 10 tiếng không mỏi.",
+        "attributes":  {
+                           "brand":  "Sihoo",
+                           "material":  "Lưới Cloud Mesh + Khung hợp kim nhôm",
+                           "armrest":  "Kê tay 6D xoay đa hướng",
+                           "max_load":  "136 kg"
+                       },
+        "created_at":  "2026-02-20T15:30:00.000Z"
+    },
+    {
+        "_id":  "prd_09",
+        "name":  "iPad Pro M4 13 inch Wi-Fi 256GB Nano-Texture",
+        "slug":  "ipad-pro-m4-13-inch-256gb",
+        "sku":  "IPADP-M4-13",
+        "price":  5490000,
+        "original_price":  6190000,
+        "stock":  14,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones",
+                             "cat_office"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Thiết bị mỏng nhất từng có của Apple với màn hình Tandem OLED Ultra Retina XDR kép, tương thích Apple Pencil Pro cho họa sĩ kỹ thuật số.",
+        "attributes":  {
+                           "brand":  "Apple",
+                           "chip":  "Apple M4",
+                           "thickness":  "5.1 mm",
+                           "display":  "13 inch Ultra Retina XDR Tandem OLED"
+                       },
+        "created_at":  "2026-02-22T09:00:00.000Z"
+    },
+    {
+        "_id":  "prd_10",
+        "name":  "Tai nghe Gaming Không Dây SteelSeries Arctis Nova Pro",
+        "slug":  "tai-nghe-steelseries-arctis-nova-pro-wireless",
+        "sku":  "SS-NOVAPRO-WL",
+        "price":  1290000,
+        "original_price":  1490000,
+        "stock":  9,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_gaming"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Hệ thống 2 pin thay nóng Infinity Power System không bao giờ gián đoạn cuộc chơi, DAC rời điều chỉnh EQ Sonar chuyên biệt cho FPS.",
+        "attributes":  {
+                           "brand":  "SteelSeries",
+                           "audio":  "Hi-Res Capable Neodymium Drivers",
+                           "battery":  "Hot-swap 2 viên pin (Vô hạn)",
+                           "anc":  "4-mic Hybrid Active Noise Cancellation"
+                       },
+        "created_at":  "2026-02-25T17:00:00.000Z"
+    },
+    {
+        "_id":  "prd_11",
+        "name":  "Màn hình LG UltraGear 27 inch OLED 240Hz 0.03ms",
+        "slug":  "man-hinh-lg-ultragear-27-oled-240hz",
+        "sku":  "LG-27GR95QE",
+        "price":  2990000,
+        "original_price":  3990000,
+        "stock":  11,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_gaming",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Màn hình OLED QHD tần số quét 240Hz, tốc độ phản hồi 0.03ms (GtG) siêu tốc và độ phủ màu DCI-P3 98.5% vừa chiến game đỉnh cao vừa dựng phim chuẩn màu.",
+        "attributes":  {
+                           "brand":  "LG",
+                           "panel":  "OLED 27 inch QHD (2560x1440)",
+                           "refresh_rate":  "240Hz / 0.03ms",
+                           "color":  "98.5% DCI-P3, HDR10"
+                       },
+        "created_at":  "2026-03-01T08:30:00.000Z"
+    },
+    {
+        "_id":  "prd_12",
+        "name":  "Màn hình Đồ họa Dell UltraSharp 27 4K USB-C Hub U2723QE",
+        "slug":  "man-hinh-dell-ultrasharp-u2723qe-4k",
+        "sku":  "DELL-U2723QE",
+        "price":  2490000,
+        "original_price":  2890000,
+        "stock":  19,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_office"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Tấm nền IPS Black đầu tiên trên thế giới với độ tương phản 2000:1, tích hợp cổng USB-C cấp nguồn 90W và Hub RJ45 tiện lợi chỉ với 1 sợi cáp cho MacBook/Ultrabook.",
+        "attributes":  {
+                           "brand":  "Dell",
+                           "panel":  "27 inch 4K UHD IPS Black",
+                           "connectivity":  "USB-C 90W PD, RJ45, DisplayPort",
+                           "color":  "100% Rec 709, 98% DCI-P3"
+                       },
+        "created_at":  "2026-03-02T10:15:00.000Z"
+    },
+    {
+        "_id":  "prd_13",
+        "name":  "Samsung Galaxy S26 Ultra 5G 512GB AI Titanium",
+        "slug":  "samsung-galaxy-s26-ultra-512gb",
+        "sku":  "SS-S26U-512",
+        "price":  5290000,
+        "original_price":  5990000,
+        "stock":  27,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Tích hợp bút S-Pen ghi chú tức thì, bộ công cụ Galaxy AI dịch thuật trực tiếp và camera mắt thần bóng đêm 200MP zoom quang 10x sắc nét.",
+        "attributes":  {
+                           "brand":  "Samsung",
+                           "cpu":  "Snapdragon 8 Gen 5 for Galaxy",
+                           "ram_storage":  "16GB / 512GB",
+                           "display":  "6.8 inch Dynamic AMOLED 2X Chống chói"
+                       },
+        "created_at":  "2026-03-04T09:00:00.000Z"
+    },
+    {
+        "_id":  "prd_14",
+        "name":  "Đồng hồ thông minh Apple Watch Ultra 3 49mm 4G Viền Titan",
+        "slug":  "apple-watch-ultra-3-49mm-titan",
+        "sku":  "AW-ULTRA3-49",
+        "price":  2790000,
+        "original_price":  3190000,
+        "stock":  16,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Thiết kế vỏ Titan chuẩn hàng không vũ trụ, màn hình Sapphire 3000 nits siêu sáng, GPS băng tần kép chính xác cho chạy bộ địa hình và lặn biển.",
+        "attributes":  {
+                           "brand":  "Apple",
+                           "size":  "49mm Titanium Case",
+                           "water_resistance":  "Chống nước 100m (EN13319)",
+                           "battery":  "Lên đến 72 giờ ở chế độ nguồn điện thấp"
+                       },
+        "created_at":  "2026-03-05T11:20:00.000Z"
+    },
+    {
+        "_id":  "prd_15",
+        "name":  "Đồng hồ Thể thao Garmin Fenix 8 Sapphire Solar 47mm",
+        "slug":  "garmin-fenix-8-sapphire-solar",
+        "sku":  "GM-FENIX8-SOL",
+        "price":  3490000,
+        "original_price":  3990000,
+        "stock":  8,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Đồng hồ GPS đa môn thể thao cao cấp tích hợp sạc năng lượng mặt trời, bản đồ TopoActive toàn cầu và đèn pin LED tích hợp.",
+        "attributes":  {
+                           "brand":  "Garmin",
+                           "glass":  "Power Sapphire™ sạc mặt trời",
+                           "battery":  "Lên đến 28 ngày",
+                           "features":  "Đo VO2 Max, Bản đồ Golf \u0026 Trail"
+                       },
+        "created_at":  "2026-03-06T14:40:00.000Z"
+    },
+    {
+        "_id":  "prd_16",
+        "name":  "Máy chơi game cầm tay ASUS ROG Ally X (24GB RAM / 1TB SSD)",
+        "slug":  "may-choi-game-cam-tay-asus-rog-ally-x",
+        "sku":  "ROG-ALLY-X-1TB",
+        "price":  3990000,
+        "original_price":  4590000,
+        "stock":  13,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_laptop"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Chiến mọi tựa game PC AAA trên hệ điều hành Windows 11 mọi lúc mọi nơi với viên pin gấp đôi 80Wh, vi xử lý AMD Ryzen Z1 Extreme và 24GB RAM LPDDR5X.",
+        "attributes":  {
+                           "brand":  "ASUS ROG",
+                           "cpu":  "AMD Ryzen Z1 Extreme",
+                           "ram_storage":  "24GB LPDDR5X / 1TB PCIe 4.0",
+                           "battery":  "80Wh Siêu bền bỉ"
+                       },
+        "created_at":  "2026-03-08T10:00:00.000Z"
+    },
+    {
+        "_id":  "prd_17",
+        "name":  "Bàn Nâng Hạ Thông Minh Epione SmartDesk Pro 2.0 Dual Motor",
+        "slug":  "ban-nang-ha-epione-smartdesk-pro-2",
+        "sku":  "EPI-SDPRO2",
+        "price":  1690000,
+        "original_price":  2290000,
+        "stock":  17,
+        "category_ids":  [
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Bàn làm việc đứng - ngồi thay đổi chiều cao linh hoạt từ 60cm - 125cm, trang bị 2 motor êm ái, cảm biến chống va chạm và 4 vị trí nhớ chiều cao.",
+        "attributes":  {
+                           "brand":  "Epione",
+                           "motor":  "Dual Motor Tải trọng 120kg",
+                           "height_range":  "60cm – 125cm",
+                           "size":  "140cm x 70cm"
+                       },
+        "created_at":  "2026-03-09T15:00:00.000Z"
+    },
+    {
+        "_id":  "prd_18",
+        "name":  "Đèn Treo Màn Hình Chống Cận BenQ ScreenBar Halo Wireless",
+        "slug":  "den-treo-man-hinh-benq-screenbar-halo",
+        "sku":  "BENQ-HALO",
+        "price":  649000,
+        "original_price":  749000,
+        "stock":  24,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_office",
+                             "cat_desk_setup"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Quang học bất đối xứng chiếu sáng bàn làm việc mà không gây chói màn hình, tích hợp đèn nền Backlight dịu mắt và núm xoay điều khiển không dây cao cấp.",
+        "attributes":  {
+                           "brand":  "BenQ",
+                           "color_temp":  "2700K – 6500K (Tự động cân bằng sáng)",
+                           "controller":  "Núm xoay cảm ứng Không dây",
+                           "cri":  "Ra \u003e 95 chuẩn màu thiết kế"
+                       },
+        "created_at":  "2026-03-10T11:30:00.000Z"
+    },
+    {
+        "_id":  "prd_19",
+        "name":  "Loa Bluetooth Marshall Stanmore III Chính Hãng ASH",
+        "slug":  "loa-bluetooth-marshall-stanmore-iii",
+        "sku":  "MS-STANMORE3",
+        "price":  1590000,
+        "original_price":  2190000,
+        "stock":  14,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_office",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Thiết kế cổ điển sang trọng nâng tầm góc làm việc, âm trường rộng mở với công suất 80W, tinh chỉnh Bass/Treble trực tiếp bằng núm đồng thau.",
+        "attributes":  {
+                           "brand":  "Marshall",
+                           "power":  "80W Class D Amplifiers",
+                           "connectivity":  "Bluetooth 5.2, RCA, AUX 3.5mm",
+                           "design":  "Bọc da Vegan \u0026 Lưới dệt Vintage"
+                       },
+        "created_at":  "2026-03-11T16:45:00.000Z"
+    },
+    {
+        "_id":  "prd_20",
+        "name":  "Tay cầm chơi game Sony DualSense Edge Wireless PS5 \u0026 PC",
+        "slug":  "tay-cam-sony-dualsense-edge-ps5-pc",
+        "sku":  "SONY-DSEDGE",
+        "price":  790000,
+        "original_price":  890000,
+        "stock":  20,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1606318801954-d46d46d3360a?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Tay cầm Pro tùy biến hoàn toàn hành trình cò súng, phím phụ mặt lưng (Back Paddles), cụm module Analog thay thế được và phản hồi xúc giác Haptic Feedback.",
+        "attributes":  {
+                           "brand":  "Sony PlayStation",
+                           "compatibility":  "PS5, Windows PC, Mac, iOS",
+                           "features":  "Adaptive Triggers, Haptic Feedback",
+                           "accessories":  "Kèm Hộp đựng cứng \u0026 4 Paddles kim loại"
+                       },
+        "created_at":  "2026-03-12T09:15:00.000Z"
+    },
+    {
+        "_id":  "prd_21",
+        "name":  "Trạm Sạc \u0026 Hub Thunderbolt 4 Anker Prime Charging Docking 14-in-1",
+        "slug":  "tram-sac-hub-anker-prime-14-in-1",
+        "sku":  "ANK-PRIME-14",
+        "price":  699000,
+        "original_price":  949000,
+        "stock":  32,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_office",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Giải pháp All-in-One cho bàn làm việc gọn gàng: vừa là củ sạc GaN 160W có màn hình thông minh, vừa là Dock xuất 2 màn hình 4K 60Hz kèm cổng LAN Gigabit.",
+        "attributes":  {
+                           "brand":  "Anker",
+                           "ports":  "14 cổng (2x HDMI 4K, 10Gbps USB-C, RJ45...)",
+                           "total_output":  "160W GaNPrime",
+                           "display":  "Màn hình LCD hiển thị công suất thực"
+                       },
+        "created_at":  "2026-03-13T13:20:00.000Z"
+    },
+    {
+        "_id":  "prd_22",
+        "name":  "Laptop Văn phòng Siêu nhẹ LG Gram Pro 16 (2026) 1.19kg",
+        "slug":  "laptop-lg-gram-pro-16-2026",
+        "sku":  "LG-GRAM16P",
+        "price":  18490000,
+        "original_price":  20990000,
+        "stock":  10,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_office"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Kỷ lục Guinness về độ mỏng nhẹ cho laptop 16 inch chỉ 1.19kg, độ bền chuẩn quân đội MIL-STD-810H và viên pin 77Wh làm việc suốt cả ngày không cần sạc.",
+        "attributes":  {
+                           "brand":  "LG",
+                           "weight":  "1.19 kg",
+                           "cpu":  "Intel Core Ultra 7 255H",
+                           "ram_storage":  "32GB RAM / 1TB NVMe SSD"
+                       },
+        "created_at":  "2026-03-14T10:10:00.000Z"
+    },
+    {
+        "_id":  "prd_23",
+        "name":  "Tai nghe True Wireless Apple AirPods Pro 3 USB-C MagSafe",
+        "slug":  "apple-airpods-pro-3-usb-c",
+        "sku":  "APP-PRO3-USBC",
+        "price":  1090000,
+        "original_price":  1490000,
+        "stock":  48,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Khử tiếng ồn chủ động gấp 2 lần, chế độ Âm thanh Thích ứng (Adaptive Audio), hộp sạc tích hợp loa tìm kiếm Precision Finding và chuẩn chống bụi nước IP54.",
+        "attributes":  {
+                           "brand":  "Apple",
+                           "chip":  "Apple H2 + Ultra Wideband U1",
+                           "battery":  "30 giờ kèm hộp sạc MagSafe",
+                           "protection":  "Chống bụi, mồ hôi \u0026 nước IP54"
+                       },
+        "created_at":  "2026-03-15T08:00:00.000Z"
+    },
+    {
+        "_id":  "prd_24",
+        "name":  "Chuột Dọc Công Thái Học Logitech Lift Vertical Ergonomic",
+        "slug":  "chuot-doc-logitech-lift-vertical-ergonomic",
+        "sku":  "LOGI-LIFT-WHT",
+        "price":  249000,
+        "original_price":  349000,
+        "stock":  35,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Góc nghiêng 57 độ tự nhiên giúp giảm áp lực lên cổ tay suốt ngày dài làm việc văn phòng, báng cầm cao su mềm mại chống mỏi hội chứng ống cổ tay.",
+        "attributes":  {
+                           "brand":  "Logitech",
+                           "angle":  "Góc nghiêng công thái học 57°",
+                           "connectivity":  "Bluetooth Low Energy \u0026 Logi Bolt",
+                           "battery":  "Lên đến 24 tháng"
+                       },
+        "created_at":  "2026-03-16T12:00:00.000Z"
+    },
+    {
+        "_id":  "prd_25",
+        "name":  "Tai nghe Gaming HyperX Cloud III Wireless",
+        "slug":  "tai-nghe-gaming-hyperx-cloud-iii",
+        "sku":  "HX-CLOUD3-WL",
+        "price":  599000,
+        "original_price":  829000,
+        "stock":  20,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_gaming",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1599669454699-248893623440?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Tai nghe gaming không dây pin 120 giờ, âm thanh vòm DTS Spatial Audio.",
+        "attributes":  {
+                           "brand":  "HyperX",
+                           "battery":  "120 giờ",
+                           "connectivity":  "2.4GHz Wireless"
+                       },
+        "created_at":  "2026-12-03T12:00:00.000Z"
+    },
+    {
+        "_id":  "prd_26",
+        "name":  "Bàn phím cơ không dây Keychron K2 Pro QMK/VIA",
+        "slug":  "ban-phim-co-khong-day-keychron-k2-pro",
+        "sku":  "KC-K2PRO-RGB",
+        "price":  499000,
+        "original_price":  699000,
+        "stock":  25,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories",
+                             "cat_office",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Bàn phím cơ layout 75% nhỏ gọn, hỗ trợ Hot-swap, khung nhôm chắc chắn và tùy biến phím linh hoạt qua QMK/VIA.",
+        "attributes":  {
+                           "brand":  "Keychron",
+                           "switch":  "Keychron K Pro Brown (Hot-swap)",
+                           "connectivity":  "Bluetooth 5.1 \u0026 USB-C",
+                           "battery":  "4000mAh"
+                       },
+        "created_at":  "2026-12-03T14:00:00.000Z"
+    },
+    {
+        "_id":  "prd_27",
+        "name":  "Màn hình Gaming LG UltraGear 27 inch 2K QHD 180Hz IPS",
+        "slug":  "man-hinh-gaming-lg-ultragear-27-2k-180hz",
+        "sku":  "LG-27GS75Q-B",
+        "price":  1890000,
+        "original_price":  2590000,
+        "stock":  18,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_gaming",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Màn hình 27 inch độ phân giải QHD 2K tấm nền Nano IPS, tần số quét 180Hz, phản hồi 1ms GTG hỗ trợ G-Sync và FreeSync sắc nét cho cả chơi game lẫn thiết kế.",
+        "attributes":  {
+                           "brand":  "LG",
+                           "display":  "27 inch QHD (2560 x 1440) IPS",
+                           "refresh_rate":  "180Hz / 1ms GTG",
+                           "color":  "sRGB 99%, HDR10"
+                       },
+        "created_at":  "2026-12-03T15:00:00.000Z"
+    },
+    {
+        "_id":  "prd_28",
+        "name":  "Đồng hồ thông minh Apple Watch Series 10 GPS 46mm Nhôm Đen Bóng",
+        "slug":  "apple-watch-series-10-gps-46mm",
+        "sku":  "AW-S10-46-BLK",
+        "price":  2190000,
+        "original_price":  2490000,
+        "stock":  20,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Thiết kế siêu mỏng 9.7mm cùng màn hình OLED góc rộng sáng rõ, chip S10 SiP mới hỗ trợ theo dõi nhịp tim, giấc ngủ và sạc nhanh 80% chỉ trong 30 phút.",
+        "attributes":  {
+                           "brand":  "Apple",
+                           "size":  "46mm Aluminum Jet Black",
+                           "chip":  "Apple S10 SiP",
+                           "water_resistance":  "Chống nước 50m (WR50)"
+                       },
+        "created_at":  "2026-12-03T16:00:00.000Z"
+    },
+    {
+        "_id":  "prd_29",
+        "name":  "Laptop Gaming Lenovo Legion Slim 5 16 inch RTX 4060",
+        "slug":  "laptop-gaming-lenovo-legion-slim-5-16-rtx-4060",
+        "sku":  "LNV-LEGION5-4060",
+        "price":  21990000,
+        "original_price":  27990000,
+        "stock":  14,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_gaming",
+                             "cat_gaming_laptop",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Laptop Gaming vỏ nhôm mỏng gọn màn hình 16 inch WQXGA 165Hz 100% sRGB, trang bị card đồ họa RTX 4060 8GB và hệ thống tản nhiệt ColdFront 5.0 mát mẻ.",
+        "attributes":  {
+                           "brand":  "Lenovo",
+                           "cpu":  "AMD Ryzen 7 8845HS",
+                           "ram":  "16GB DDR5 5600MHz",
+                           "storage":  "512GB PCIe 4.0 SSD",
+                           "gpu":  "NVIDIA GeForce RTX 4060 8GB"
+                       },
+        "created_at":  "2026-12-10T09:00:00.000Z"
+    },
+    {
+        "_id":  "prd_30",
+        "name":  "Laptop Gaming Acer Predator Helios Neo 16 i7 Gen 14",
+        "slug":  "laptop-gaming-acer-predator-helios-neo-16",
+        "sku":  "ACR-PHN16-I7",
+        "price":  23490000,
+        "original_price":  26490000,
+        "stock":  11,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_gaming",
+                             "cat_gaming_laptop"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Hiệu năng chiến game đỉnh cao với vi xử lý Intel Core i7-14700HX, tản nhiệt kim loại lỏng AeroBlade 3D Gen 5 và màn hình 2K 165Hz G-Sync mượt mà.",
+        "attributes":  {
+                           "brand":  "Acer",
+                           "cpu":  "Intel Core i7-14700HX",
+                           "ram":  "16GB DDR5",
+                           "storage":  "1TB NVMe SSD",
+                           "display":  "16 inch WQXGA 165Hz 100% DCI-P3"
+                       },
+        "created_at":  "2026-12-10T10:00:00.000Z"
+    },
+    {
+        "_id":  "prd_31",
+        "name":  "Laptop Dell XPS 13 9345 Snapdragon X Elite OLED",
+        "slug":  "laptop-dell-xps-13-9345-oled",
+        "sku":  "DELL-XPS13-9345",
+        "price":  19990000,
+        "original_price":  25490000,
+        "stock":  16,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Ultrabook khung nhôm CNC sang trọng, màn hình OLED 3K cảm ứng viền siêu mỏng InfinityEdge và thời lượng pin lên đến 24 giờ cho doanh nhân.",
+        "attributes":  {
+                           "brand":  "Dell",
+                           "cpu":  "Snapdragon X Elite 12-core AI",
+                           "ram":  "16GB LPDDR5X",
+                           "storage":  "512GB NVMe SSD",
+                           "weight":  "1.17 kg"
+                       },
+        "created_at":  "2026-12-11T08:30:00.000Z"
+    },
+    {
+        "_id":  "prd_32",
+        "name":  "Laptop Văn phòng ASUS Zenbook 14 OLED 16GB/512GB",
+        "slug":  "laptop-asus-zenbook-14-oled-16gb-512gb",
+        "sku":  "ASUS-UX3405-OLED",
+        "price":  18290000,
+        "original_price":  20790000,
+        "stock":  21,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_office"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Laptop mỏng nhẹ 1.2kg màn hình ASUS Lumina OLED 120Hz chuẩn màu Pantone, vi xử lý Intel Core Ultra 5 tích hợp NPU AI tối ưu họp trực tuyến.",
+        "attributes":  {
+                           "brand":  "ASUS",
+                           "cpu":  "Intel Core Ultra 5 125H",
+                           "ram":  "16GB LPDDR5X",
+                           "storage":  "512GB PCIe 4.0 SSD",
+                           "display":  "14 inch 2.8K OLED 120Hz"
+                       },
+        "created_at":  "2026-12-11T10:15:00.000Z"
+    },
+    {
+        "_id":  "prd_33",
+        "name":  "MacBook Air 15 inch M4 16GB/512GB Midnight",
+        "slug":  "macbook-air-15-m4-16gb-512gb",
+        "sku":  "MBA-15-M4-512",
+        "price":  20490000,
+        "original_price":  25990000,
+        "stock":  19,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Màn hình Liquid Retina 15.3 inch rộng rãi, thiết kế không quạt tản nhiệt êm ái tuyệt đối, hệ thống 6 loa Spatial Audio và pin 18 giờ bền bỉ.",
+        "attributes":  {
+                           "brand":  "Apple",
+                           "cpu":  "Apple M4 10-core",
+                           "ram":  "16GB Unified Memory",
+                           "storage":  "512GB SSD",
+                           "display":  "15.3 inch Liquid Retina"
+                       },
+        "created_at":  "2026-12-12T09:00:00.000Z"
+    },
+    {
+        "_id":  "prd_34",
+        "name":  "Xiaomi 15 Ultra 5G 512GB Camera Leica",
+        "slug":  "xiaomi-15-ultra-5g-512gb-leica",
+        "sku":  "XM-15ULTRA-512",
+        "price":  4790000,
+        "original_price":  6290000,
+        "stock":  26,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Flagship nhiếp ảnh hợp tác cùng Leica với cảm biến chính 1 inch, ống kính tiềm vọng 200MP, sạc siêu nhanh 90W và màn hình LTPO AMOLED 2K 120Hz.",
+        "attributes":  {
+                           "brand":  "Xiaomi",
+                           "cpu":  "Snapdragon 8 Elite",
+                           "ram_storage":  "16GB / 512GB",
+                           "camera":  "Bộ 4 camera Leica 50MP + 200MP"
+                       },
+        "created_at":  "2026-12-12T14:00:00.000Z"
+    },
+    {
+        "_id":  "prd_35",
+        "name":  "iPhone 16 Plus 256GB Chính Hãng VN/A",
+        "slug":  "iphone-16-plus-256gb-vna",
+        "sku":  "IP16PL-256-BLU",
+        "price":  4990000,
+        "original_price":  5690000,
+        "stock":  33,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Màn hình lớn 6.7 inch Super Retina XDR, nút Điều Khiển Camera tiện lợi, chip Apple A18 mạnh mẽ cùng thời lượng pin phát video liên tục 27 giờ.",
+        "attributes":  {
+                           "brand":  "Apple",
+                           "chip":  "Apple A18",
+                           "storage":  "256GB",
+                           "display":  "6.7 inch Super Retina XDR OLED"
+                       },
+        "created_at":  "2026-12-13T09:15:00.000Z"
+    },
+    {
+        "_id":  "prd_36",
+        "name":  "Samsung Galaxy Tab S10 Ultra 14.6 inch Kèm Bút S-Pen",
+        "slug":  "samsung-galaxy-tab-s10-ultra-14-6",
+        "sku":  "SS-TABS10U-256",
+        "price":  4490000,
+        "original_price":  5790000,
+        "stock":  15,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Máy tính bảng màn hình cực đại 14.6 inch Dynamic AMOLED 2X chống phản chiếu, đi kèm bút S-Pen độ trễ 2.8ms và chế độ Samsung DeX đa nhiệm như laptop.",
+        "attributes":  {
+                           "brand":  "Samsung",
+                           "display":  "14.6 inch Dynamic AMOLED 2X 120Hz",
+                           "ram_storage":  "12GB / 256GB",
+                           "accessories":  "Kèm bút S-Pen chính hãng trong hộp"
+                       },
+        "created_at":  "2026-12-13T15:30:00.000Z"
+    },
+    {
+        "_id":  "prd_37",
+        "name":  "Máy tính bảng Xiaomi Pad 7 Pro 11.2 inch 144Hz",
+        "slug":  "may-tinh-bang-xiaomi-pad-7-pro",
+        "sku":  "XM-PAD7P-256",
+        "price":  3290000,
+        "original_price":  3790000,
+        "stock":  28,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones",
+                             "cat_office"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Màn hình 3.2K sắc nét tần số quét 144Hz, hệ thống 4 loa Dolby Atmos, pin 8850mAh sạc nhanh 67W phù hợp học tập, ghi chú và giải trí mượt mà.",
+        "attributes":  {
+                           "brand":  "Xiaomi",
+                           "cpu":  "Snapdragon 8s Gen 3",
+                           "display":  "11.2 inch 3.2K 144Hz",
+                           "battery":  "8850mAh • Sạc nhanh 67W"
+                       },
+        "created_at":  "2026-12-14T10:00:00.000Z"
+    },
+    {
+        "_id":  "prd_38",
+        "name":  "Màn hình Gaming ASUS ROG Strix XG27ACS 27 inch 2K 180Hz",
+        "slug":  "man-hinh-gaming-asus-rog-strix-xg27acs",
+        "sku":  "ROG-XG27ACS",
+        "price":  2190000,
+        "original_price":  2890000,
+        "stock":  19,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_gaming",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1616763355548-1b606f439f86?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Tấm nền Fast IPS 2K 180Hz phản hồi 1ms GTG tích hợp công nghệ ELMB Sync chống nhòe chuyển động, cổng USB-C tiện lợi và chân đế kèm khe đặt điện thoại.",
+        "attributes":  {
+                           "brand":  "ASUS ROG",
+                           "panel":  "27 inch Fast IPS QHD (2560x1440)",
+                           "refresh_rate":  "180Hz / 1ms GTG",
+                           "connectivity":  "DisplayPort 1.4, HDMI 2.0, USB-C"
+                       },
+        "created_at":  "2026-12-14T14:20:00.000Z"
+    },
+    {
+        "_id":  "prd_39",
+        "name":  "Màn hình Cong Gaming Samsung Odyssey G7 32 inch 240Hz",
+        "slug":  "man-hinh-cong-samsung-odyssey-g7-32",
+        "sku":  "SS-ODYSSEY-G7-32",
+        "price":  2890000,
+        "original_price":  3390000,
+        "stock":  10,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_gaming"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Độ cong 1000R ôm trọn tầm nhìn kết hợp tấm nền QLED QHD 240Hz chuẩn HDR600, mang lại trải nghiệm nhập vai mãn nhãn trong mọi tựa game AAA.",
+        "attributes":  {
+                           "brand":  "Samsung",
+                           "panel":  "32 inch QLED Cong 1000R QHD",
+                           "refresh_rate":  "240Hz / 1ms",
+                           "hdr":  "DisplayHDR 600"
+                       },
+        "created_at":  "2026-12-15T09:00:00.000Z"
+    },
+    {
+        "_id":  "prd_40",
+        "name":  "Màn hình Đồ họa ASUS ProArt Display PA279CRV 27 inch 4K",
+        "slug":  "man-hinh-do-hoa-asus-proart-pa279crv-4k",
+        "sku":  "ASUS-PA279CRV",
+        "price":  2390000,
+        "original_price":  3190000,
+        "stock":  14,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1547119957-637f8679db1e?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Màn hình chuyên dựng phim và thiết kế đồ họa đạt chứng nhận Calman Verified Delta E \u003c 2, phủ 99% DCI-P3, hỗ trợ USB-C Power Delivery 96W.",
+        "attributes":  {
+                           "brand":  "ASUS",
+                           "panel":  "27 inch 4K UHD IPS (3840x2160)",
+                           "color":  "99% DCI-P3, 99% Adobe RGB, Delta E \u003c 2",
+                           "connectivity":  "USB-C 96W PD, Daisy Chain DP"
+                       },
+        "created_at":  "2026-12-15T13:45:00.000Z"
+    },
+    {
+        "_id":  "prd_41",
+        "name":  "Loa Bluetooth Di Động JBL Charge 6 Chống Nước IP67",
+        "slug":  "loa-bluetooth-jbl-charge-6-ip67",
+        "sku":  "JBL-CHARGE6-BLK",
+        "price":  990000,
+        "original_price":  1390000,
+        "stock":  42,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Chất âm JBL Original Pro Sound trầm ấm mạnh mẽ, pin chơi nhạc 24 giờ kiêm sạc dự phòng cho điện thoại, chuẩn kháng nước bụi IP67 đi biển thoải mái.",
+        "attributes":  {
+                           "brand":  "JBL",
+                           "power":  "40W RMS",
+                           "battery":  "Lên đến 24 giờ",
+                           "protection":  "Chống nước \u0026 bụi IP67"
+                       },
+        "created_at":  "2026-12-16T08:30:00.000Z"
+    },
+    {
+        "_id":  "prd_42",
+        "name":  "Tai nghe In-ear Sony WF-1000XM5 Chống Ồn Chủ Động",
+        "slug":  "tai-nghe-sony-wf-1000xm5-anc",
+        "sku":  "SONY-WF1000XM5",
+        "price":  1190000,
+        "original_price":  1390000,
+        "stock":  31,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_office"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Thiết kế gọn nhẹ hơn 25% so với thế hệ trước, trang bị chip xử lý tích hợp V2 khử ồn đỉnh cao, hỗ trợ LDAC Hi-Res Audio và kết nối 2 thiết bị cùng lúc.",
+        "attributes":  {
+                           "brand":  "Sony",
+                           "driver":  "Dynamic Driver X 8.4mm",
+                           "battery":  "24 giờ kèm hộp sạc không dây",
+                           "anc":  "Chống ồn chủ động đa micro AI"
+                       },
+        "created_at":  "2026-12-16T11:00:00.000Z"
+    },
+    {
+        "_id":  "prd_43",
+        "name":  "Đồng hồ Thông minh Samsung Galaxy Watch Ultra LTE 47mm",
+        "slug":  "samsung-galaxy-watch-ultra-lte-47mm",
+        "sku":  "SS-GWULTRA-47",
+        "price":  2390000,
+        "original_price":  3090000,
+        "stock":  18,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Khung viền Titanium Grade 4 bền bỉ chuẩn quân đội, cảm biến BioActive thế hệ mới phân tích sức khỏe bằng Galaxy AI và thời lượng pin 100 giờ.",
+        "attributes":  {
+                           "brand":  "Samsung",
+                           "size":  "47mm Titanium Cushion Design",
+                           "water_resistance":  "10ATM + IP68",
+                           "battery":  "590mAh (lên đến 100 giờ tiết kiệm pin)"
+                       },
+        "created_at":  "2026-12-17T09:30:00.000Z"
+    },
+    {
+        "_id":  "prd_44",
+        "name":  "Đồng hồ Thông minh Huawei Watch GT 5 Pro 46mm Titanium",
+        "slug":  "huawei-watch-gt-5-pro-46mm-titanium",
+        "sku":  "HW-GT5PRO-46",
+        "price":  1790000,
+        "original_price":  2090000,
+        "stock":  23,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Vỏ hợp kim Titan hàng không cùng mặt kính Sapphire chống trầy, theo dõi hơn 100 chế độ thể thao kèm bản đồ sân Golf và thời lượng pin 14 ngày.",
+        "attributes":  {
+                           "brand":  "Huawei",
+                           "size":  "46mm Titanium \u0026 Sapphire",
+                           "battery":  "Lên đến 14 ngày sử dụng",
+                           "compatibility":  "Android \u0026 iOS"
+                       },
+        "created_at":  "2026-12-17T14:00:00.000Z"
+    },
+    {
+        "_id":  "prd_45",
+        "name":  "Máy chơi game cầm tay Steam Deck OLED 1TB HDR",
+        "slug":  "may-choi-game-cam-tay-steam-deck-oled-1tb",
+        "sku":  "VLV-SDECK-OLED-1TB",
+        "price":  3790000,
+        "original_price":  4890000,
+        "stock":  12,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_laptop",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Màn hình OLED 7.4 inch HDR 90Hz chống chói cao cấp, Wi-Fi 6E siêu tốc, viên pin 50Wh chơi game liên tục 3–12 giờ cùng kho hàng chục nghìn game Steam.",
+        "attributes":  {
+                           "brand":  "Valve",
+                           "display":  "7.4 inch HDR OLED 90Hz 1000 nits",
+                           "storage":  "1TB NVMe SSD",
+                           "connectivity":  "Wi-Fi 6E, Bluetooth 5.3"
+                       },
+        "created_at":  "2026-12-18T10:00:00.000Z"
+    },
+    {
+        "_id":  "prd_46",
+        "name":  "Bàn phím cơ Gaming Razer Huntsman V3 Pro TKL Rapid Trigger",
+        "slug":  "ban-phim-co-razer-huntsman-v3-pro-tkl",
+        "sku":  "RZ-HUNTSMAN-V3TKL",
+        "price":  790000,
+        "original_price":  1090000,
+        "stock":  27,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Switch quang học Analog Gen-2 hỗ trợ chế độ Rapid Trigger chỉnh điểm nhận phím siêu nhạy từ 0.1mm – 4.0mm dành riêng cho tuyển thủ Valorant \u0026 CS2.",
+        "attributes":  {
+                           "brand":  "Razer",
+                           "layout":  "Tenkeyless (80%)",
+                           "switch":  "Razer Analog Optical Gen-2",
+                           "features":  "Rapid Trigger Mode, Kê tay nam châm"
+                       },
+        "created_at":  "2026-12-18T15:00:00.000Z"
+    },
+    {
+        "_id":  "prd_47",
+        "name":  "Chuột Gaming Không Dây Logitech G Pro X Superlight 2",
+        "slug":  "chuot-gaming-logitech-g-pro-x-superlight-2",
+        "sku":  "LOGI-GPX-SL2",
+        "price":  649000,
+        "original_price":  749000,
+        "stock":  36,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1613141411244-0e4ac259d217?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Trọng lượng chỉ 60g, cảm biến HERO 2 32.000 DPI, switch lai quang-cơ LIGHTFORCE sắc nét và kết nối LIGHTSPEED không độ trễ pin 95 giờ.",
+        "attributes":  {
+                           "brand":  "Logitech",
+                           "weight":  "60g Siêu nhẹ",
+                           "sensor":  "HERO 2 (32.000 DPI)",
+                           "battery":  "Lên đến 95 giờ • Sạc USB-C"
+                       },
+        "created_at":  "2026-12-19T09:00:00.000Z"
+    },
+    {
+        "_id":  "prd_48",
+        "name":  "Ghế Công Thái Học Epione EasyChair 2.0 Lưới German Krall",
+        "slug":  "ghe-cong-thai-hoc-epione-easychair-2",
+        "sku":  "EPI-EASYCHAIR2",
+        "price":  1290000,
+        "original_price":  1790000,
+        "stock":  16,
+        "category_ids":  [
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_gaming",
+                             "cat_promotions"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Trang bị lưới nhập khẩu Đức thoáng mát bền bỉ, cơ chế hỗ trợ thắt lưng True-Lumbar 4 cấp độ và piston Class 4 đạt chuẩn an toàn BIFMA.",
+        "attributes":  {
+                           "brand":  "Epione",
+                           "material":  "Lưới German Krall + Chân hợp kim",
+                           "armrest":  "Kê tay 4D bọc PU êm ái",
+                           "warranty":  "Bảo hành chính hãng 5 năm"
+                       },
+        "created_at":  "2026-12-19T14:30:00.000Z"
+    },
+    {
+        "_id":  "prd_49",
+        "name":  "Giá Đỡ Màn Hình Khí Nén Human Motion T9 Pro Dual Arm",
+        "slug":  "gia-do-man-hinh-human-motion-t9-pro-dual",
+        "sku":  "HM-T9PRO-DUAL",
+        "price":  449000,
+        "original_price":  529000,
+        "stock":  40,
+        "category_ids":  [
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_desk_setup"
+                         ],
+        "is_featured":  false,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1593062096033-9a26b09da705?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Tay đỡ 2 màn hình lò xo khí nén chịu tải tới 15kg mỗi tay (17–32 inch), xoay 360 độ linh hoạt giúp giải phóng hoàn toàn không gian mặt bàn.",
+        "attributes":  {
+                           "brand":  "Human Motion",
+                           "compatibility":  "2 màn hình 17 – 32 inch (VESA 75/100)",
+                           "max_load":  "15 kg / mỗi cánh tay",
+                           "material":  "Hợp kim nhôm hàng không nguyên khối"
+                       },
+        "created_at":  "2026-12-20T09:15:00.000Z"
+    },
+    {
+        "_id":  "prd_50",
+        "name":  "Củ Sạc Nhanh GaN Ugreen Nexode Pro 160W 4 Cổng USB-C",
+        "slug":  "cu-sac-nhanh-gan-ugreen-nexode-pro-160w",
+        "sku":  "UGR-NEXPRO-160W",
+        "price":  349000,
+        "original_price":  499000,
+        "stock":  60,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_office",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "is_featured":  true,
+        "status":  "active",
+        "thumbnail":  "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "description":  "Công nghệ GaNInfinity siêu nhỏ gọn, sạc nhanh PD 3.1 tối đa 140W cho MacBook Pro 16 inch cùng lúc với điện thoại, tablet và tai nghe cực kỳ an toàn.",
+        "attributes":  {
+                           "brand":  "Ugreen",
+                           "total_output":  "160W (3 cổng USB-C + 1 cổng USB-A)",
+                           "protocol":  "PD 3.1, QC 4.0+, PPS",
+                           "safety":  "Cảm biến kiểm soát nhiệt Thermal Guard"
+                       },
+        "created_at":  "2026-12-20T16:00:00.000Z"
+    },
+    {
+        "stock":  12,
+        "original_price":  30990000,
+        "thumbnail":  "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "MSI-STL16-4070",
+        "description":  "Laptop Gaming vỏ hợp kim Magie siêu nhẹ 1.99kg, GPU RTX 4070 8GB, màn hình MiniLED 240Hz cùng hệ thống 6 loa Dynaudio đỉnh cao.",
+        "name":  "Laptop Gaming MSI Stealth 16 AI Studio RTX 4070",
+        "price":  24490000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_gaming",
+                             "cat_gaming_laptop",
+                             "cat_promotions"
+                         ],
+        "slug":  "laptop-gaming-msi-stealth-16-ai-studio-rtx-4070",
+        "attributes":  {
+                           "brand":  "MSI",
+                           "cpu":  "Intel Core Ultra 9 185H",
+                           "ram":  "32GB DDR5",
+                           "storage":  "1TB NVMe SSD"
+                       },
+        "created_at":  "2026-12-21T08:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_51"
+    },
+    {
+        "stock":  15,
+        "original_price":  25490000,
+        "thumbnail":  "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "HP-OMEN14-OLED",
+        "description":  "Chiếc laptop gaming 14 inch siêu di động chỉ 1.63kg, màn hình OLED 2.8K 120Hz chuẩn IMAX Enhanced và bàn phím RGB Pudding độc đáo.",
+        "name":  "Laptop Gaming HP OMEN Transcend 14 OLED",
+        "price":  22490000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_gaming",
+                             "cat_gaming_laptop"
+                         ],
+        "slug":  "laptop-gaming-hp-omen-transcend-14-oled",
+        "attributes":  {
+                           "brand":  "HP",
+                           "cpu":  "Intel Core Ultra 7 155H",
+                           "ram":  "16GB LPDDR5X",
+                           "display":  "14 inch 2.8K OLED 120Hz"
+                       },
+        "created_at":  "2026-12-21T09:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_52"
+    },
+    {
+        "stock":  17,
+        "original_price":  24990000,
+        "thumbnail":  "https://images.unsplash.com/photo-1504707748692-419802cf939d?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "GGB-AORUS16X",
+        "description":  "Màn hình 4 viền siêu mỏng tỷ lệ hiển thị 91%, tản nhiệt WINDFORCE Infinity mát mẻ và công nghệ AI Nexus tối ưu FPS tự động.",
+        "name":  "Laptop Gaming Gigabyte AORUS 16X RTX 4060",
+        "price":  19790000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_laptops",
+                             "cat_gaming",
+                             "cat_gaming_laptop",
+                             "cat_promotions"
+                         ],
+        "slug":  "laptop-gaming-gigabyte-aorus-16x-rtx-4060",
+        "attributes":  {
+                           "gpu":  "RTX 4060 8GB 140W",
+                           "brand":  "Gigabyte",
+                           "cpu":  "Intel Core i7-14650HX",
+                           "ram":  "16GB DDR5"
+                       },
+        "created_at":  "2026-12-21T10:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_53"
+    },
+    {
+        "stock":  14,
+        "original_price":  4990000,
+        "thumbnail":  "https://images.unsplash.com/photo-1592840496694-26d035b52b48?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "LNV-LEGIONGO-1TB",
+        "description":  "Màn hình cực đại 8.8 inch 144Hz sắc nét, tay cầm TrueStrike tháo rời biến thành chuột FPS chuyên dụng cùng chip AMD Ryzen Z1 Extreme.",
+        "name":  "Máy chơi game cầm tay Lenovo Legion Go 8.8 inch QHD+",
+        "price":  3890000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_laptop",
+                             "cat_promotions"
+                         ],
+        "slug":  "may-choi-game-cam-tay-lenovo-legion-go",
+        "attributes":  {
+                           "brand":  "Lenovo",
+                           "cpu":  "AMD Ryzen Z1 Extreme",
+                           "display":  "8.8 inch QHD+ 144Hz",
+                           "storage":  "1TB SSD"
+                       },
+        "created_at":  "2026-12-21T11:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_54"
+    },
+    {
+        "stock":  11,
+        "original_price":  4790000,
+        "thumbnail":  "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "MSI-CLAW8-1TB",
+        "description":  "Trang bị vi xử lý Intel Core Ultra Lunar Lake tiết kiệm điện, viên pin dung lượng lớn 80Wh, 2 cổng Thunderbolt 4 và cần Analog Hall Effect chống trôi.",
+        "name":  "Máy chơi game cầm tay MSI Claw 8 AI+ 1TB",
+        "price":  4190000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_laptop"
+                         ],
+        "slug":  "may-choi-game-cam-tay-msi-claw-8-ai-plus",
+        "attributes":  {
+                           "ram_storage":  "32GB RAM / 1TB SSD",
+                           "brand":  "MSI",
+                           "cpu":  "Intel Core Ultra 7 258V",
+                           "battery":  "80Wh"
+                       },
+        "created_at":  "2026-12-21T12:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_55"
+    },
+    {
+        "stock":  24,
+        "original_price":  5890000,
+        "thumbnail":  "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "OPPO-FX8P-512",
+        "description":  "Hệ thống 2 ống kính tiềm vọng kép tinh chỉnh cùng Hasselblad, viên pin Silicon-Carbon 5910mAh siêu bền và sạc nhanh SuperVOOC 80W.",
+        "name":  "OPPO Find X8 Pro 5G 512GB Camera Hasselblad",
+        "price":  4590000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones",
+                             "cat_promotions"
+                         ],
+        "slug":  "oppo-find-x8-pro-5g-512gb-hasselblad",
+        "attributes":  {
+                           "ram_storage":  "16GB / 512GB",
+                           "brand":  "OPPO",
+                           "cpu":  "MediaTek Dimensity 9400",
+                           "battery":  "5910mAh"
+                       },
+        "created_at":  "2026-12-22T08:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_56"
+    },
+    {
+        "stock":  18,
+        "original_price":  5590000,
+        "thumbnail":  "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "GGL-PX9PXL-256",
+        "description":  "Trải nghiệm Android thuần mượt mà cập nhật 7 năm, trợ lý Gemini AI tích hợp sâu và cụm camera Super Actua chụp đêm hàng đầu thế giới.",
+        "name":  "Google Pixel 9 Pro XL 256GB AI Camera",
+        "price":  4890000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones"
+                         ],
+        "slug":  "google-pixel-9-pro-xl-256gb",
+        "attributes":  {
+                           "chip":  "Google Tensor G4",
+                           "brand":  "Google",
+                           "ram_storage":  "16GB / 256GB",
+                           "display":  "6.8 inch Super Actua 120Hz"
+                       },
+        "created_at":  "2026-12-22T09:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_57"
+    },
+    {
+        "stock":  29,
+        "original_price":  4990000,
+        "thumbnail":  "https://images.unsplash.com/photo-1623126908029-58cb08a2b272?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "IPADA-M3-11-256",
+        "description":  "Hiệu năng chip Apple M3 vượt trội cho học tập, vẽ minh họa và biên tập video 4K, hỗ trợ Apple Pencil Pro và bàn phím Magic Keyboard.",
+        "name":  "iPad Air M3 11 inch Wi-Fi 256GB Starlight",
+        "price":  3990000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_phones",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "slug":  "ipad-air-m3-11-inch-256gb",
+        "attributes":  {
+                           "chip":  "Apple M3",
+                           "brand":  "Apple",
+                           "storage":  "256GB",
+                           "display":  "11 inch Liquid Retina"
+                       },
+        "created_at":  "2026-12-22T10:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_58"
+    },
+    {
+        "stock":  13,
+        "original_price":  3590000,
+        "thumbnail":  "https://images.unsplash.com/photo-1593640495253-23196b27a87f?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "MSI-271QPX-360",
+        "description":  "Tấm nền Samsung QD-OLED 2K tần số quét siêu tốc 360Hz, độ trễ 0.03ms cùng công nghệ bảo vệ tấm nền OLED Care 2.0 chống lưu ảnh.",
+        "name":  "Màn hình Gaming MSI MAG 271QPX QD-OLED 360Hz",
+        "price":  2790000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_gaming",
+                             "cat_promotions"
+                         ],
+        "slug":  "man-hinh-gaming-msi-mag-271qpx-qd-oled-360hz",
+        "attributes":  {
+                           "refresh_rate":  "360Hz / 0.03ms",
+                           "brand":  "MSI",
+                           "panel":  "27 inch QD-OLED 2K",
+                           "color":  "99% DCI-P3"
+                       },
+        "created_at":  "2026-12-22T11:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_59"
+    },
+    {
+        "stock":  20,
+        "original_price":  2490000,
+        "thumbnail":  "https://images.unsplash.com/photo-1547082299-de196ea013d6?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "GGB-M27QX-240",
+        "description":  "Màn hình SuperSpeed IPS 240Hz tích hợp sẵn bộ chuyển mạch KVM giúp dùng chung 1 bộ chuột phím điều khiển cả PC và Laptop tiện lợi.",
+        "name":  "Màn hình Gaming Gigabyte M27Q X 27 inch 240Hz KVM",
+        "price":  2090000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_gaming"
+                         ],
+        "slug":  "man-hinh-gaming-gigabyte-m27q-x-240hz",
+        "attributes":  {
+                           "refresh_rate":  "240Hz / 1ms",
+                           "brand":  "Gigabyte",
+                           "panel":  "27 inch SS IPS QHD",
+                           "features":  "Tích hợp KVM Switch"
+                       },
+        "created_at":  "2026-12-22T12:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_60"
+    },
+    {
+        "stock":  16,
+        "original_price":  3290000,
+        "thumbnail":  "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "BENQ-PD2725U",
+        "description":  "Chuyên dụng cho Designer \u0026 MacBook với chế độ màu M-Book đồng bộ hoàn hảo, cổng Thunderbolt 3 65W và núm xoay Hotkey Puck G2 tiện dụng.",
+        "name":  "Màn hình Đồ họa BenQ PD2725U 27 inch 4K Thunderbolt 3",
+        "price":  2590000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "slug":  "man-hinh-do-hoa-benq-pd2725u-4k",
+        "attributes":  {
+                           "color":  "95% P3, 100% sRGB, Pantone Validated",
+                           "brand":  "BenQ",
+                           "connectivity":  "Thunderbolt 3",
+                           "panel":  "27 inch 4K UHD IPS"
+                       },
+        "created_at":  "2026-12-22T13:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_61"
+    },
+    {
+        "stock":  15,
+        "original_price":  3090000,
+        "thumbnail":  "https://images.unsplash.com/photo-1551645120-d70bfe84c826?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "LG-34WQ75C-B",
+        "description":  "Màn hình cong 21:9 rộng rãi chia 3 cửa sổ đa nhiệm cực sướng cho lập trình viên, phân tích dữ liệu và dựng timeline video chuyên nghiệp.",
+        "name":  "Màn hình Siêu Rộng LG UltraWide 34 inch QHD USB-C",
+        "price":  2690000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_monitors",
+                             "cat_office"
+                         ],
+        "slug":  "man-hinh-lg-ultrawide-34-qhd-usbc",
+        "attributes":  {
+                           "brand":  "LG",
+                           "audio":  "Loa tích hợp 14W MaxxAudio",
+                           "connectivity":  "USB-C 90W PD, RJ45 LAN",
+                           "panel":  "34 inch Cong 21:9 WQHD IPS"
+                       },
+        "created_at":  "2026-12-22T14:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_62"
+    },
+    {
+        "stock":  25,
+        "original_price":  2090000,
+        "thumbnail":  "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "BOSE-QCU-BLK",
+        "description":  "Khả năng chống ồn yên tĩnh đẳng cấp thế giới kết hợp âm thanh không gian Bose Immersive Audio và đệm tai da mềm đeo êm cả chuyến bay dài.",
+        "name":  "Tai nghe Chống Ồn Bose QuietComfort Ultra Wireless",
+        "price":  1590000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_office",
+                             "cat_promotions"
+                         ],
+        "slug":  "tai-nghe-bose-quietcomfort-ultra-wireless",
+        "attributes":  {
+                           "brand":  "Bose",
+                           "battery":  "24 giờ sử dụng",
+                           "connectivity":  "Bluetooth 5.3, aptX Adaptive",
+                           "anc":  "CustomTune ANC Hàng đầu"
+                       },
+        "created_at":  "2026-12-23T08:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_63"
+    },
+    {
+        "stock":  38,
+        "original_price":  1190000,
+        "thumbnail":  "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "SS-BUDS3P-SLV",
+        "description":  "Thiết kế thân Blade Lights cá tính, loa 2 chiều Hi-Fi 24-bit sắc nét, tích hợp phiên dịch trực tiếp Galaxy AI và chống nước IP57.",
+        "name":  "Tai nghe True Wireless Samsung Galaxy Buds3 Pro AI",
+        "price":  890000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_promotions"
+                         ],
+        "slug":  "tai-nghe-samsung-galaxy-buds3-pro-ai",
+        "attributes":  {
+                           "brand":  "Samsung",
+                           "audio":  "Loa 2 chiều 24-bit/96kHz",
+                           "features":  "Galaxy AI Phiên dịch viên",
+                           "protection":  "Chống nước IP57"
+                       },
+        "created_at":  "2026-12-23T09:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_64"
+    },
+    {
+        "stock":  19,
+        "original_price":  1990000,
+        "thumbnail":  "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "HK-AURA4-BLK",
+        "description":  "Tuyệt tác vòm kính trong suốt với 324 viên pha lê LED 5 chủ đề ánh sáng theo nhạc, công suất 130W cho âm bass sâu đầy mê hoặc.",
+        "name":  "Loa Di Động Harman Kardon Aura Studio 4 LED 360°",
+        "price":  1690000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_audio",
+                             "cat_desk_setup"
+                         ],
+        "slug":  "loa-harman-kardon-aura-studio-4-led",
+        "attributes":  {
+                           "brand":  "Harman Kardon",
+                           "lighting":  "LED 360° 5 chế độ",
+                           "connectivity":  "Bluetooth 4.2, AUX",
+                           "power":  "130W (Subwoofer 100W + 6 loa vệ tinh)"
+                       },
+        "created_at":  "2026-12-23T10:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_65"
+    },
+    {
+        "stock":  16,
+        "original_price":  3290000,
+        "thumbnail":  "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "GM-FR965-TIT",
+        "description":  "Viền Titanium siêu nhẹ 53g dành cho vận động viên chạy bộ \u0026 Triathlon, màn hình AMOLED rực rỡ, bản đồ màu ngoại tuyến và pin 23 ngày.",
+        "name":  "Đồng hồ Thể thao Garmin Forerunner 965 AMOLED",
+        "price":  2590000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables",
+                             "cat_promotions"
+                         ],
+        "slug":  "dong-ho-garmin-forerunner-965-amoled",
+        "attributes":  {
+                           "brand":  "Garmin",
+                           "battery":  "23 ngày (31 giờ GPS)",
+                           "display":  "1.4 inch AMOLED",
+                           "features":  "Sẵn sàng tập luyện, Bản đồ đa băng tần"
+                       },
+        "created_at":  "2026-12-23T11:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_66"
+    },
+    {
+        "stock":  34,
+        "original_price":  1590000,
+        "thumbnail":  "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "XM-WS4-47BLK",
+        "description":  "Thiết kế vòng Bezel xoay tháo lắp thay đổi phong cách nhanh chóng, màn hình AMOLED 1500 nits siêu sáng và pin bền bỉ 15 ngày.",
+        "name":  "Đồng hồ Thông minh Xiaomi Watch S4 47mm Viền Rời",
+        "price":  1190000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables",
+                             "cat_promotions"
+                         ],
+        "slug":  "dong-ho-xiaomi-watch-s4-47mm",
+        "attributes":  {
+                           "brand":  "Xiaomi",
+                           "battery":  "Lên đến 15 ngày",
+                           "display":  "1.43 inch AMOLED 60Hz",
+                           "os":  "Xiaomi HyperOS 2"
+                       },
+        "created_at":  "2026-12-23T12:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_67"
+    },
+    {
+        "stock":  22,
+        "original_price":  1690000,
+        "thumbnail":  "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "AMZ-TREX3-ONX",
+        "description":  "Khung thép không gỉ 316L chịu nhiệt từ -30°C đến 70°C, chống nước lặn sâu 45m, màn hình 2000 nits và thời lượng pin kỷ lục 27 ngày.",
+        "name":  "Đồng hồ Thông minh Amazfit T-Rex 3 GPS Bền Bỉ",
+        "price":  1390000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables"
+                         ],
+        "slug":  "dong-ho-amazfit-t-rex-3-gps",
+        "attributes":  {
+                           "brand":  "Amazfit",
+                           "battery":  "27 ngày sử dụng",
+                           "gps":  "6 hệ thống vệ tinh băng tần kép",
+                           "durability":  "Chuẩn quân đội • Chống nước 10ATM"
+                       },
+        "created_at":  "2026-12-23T13:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_68"
+    },
+    {
+        "stock":  18,
+        "original_price":  2190000,
+        "thumbnail":  "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "GGL-PW3-45",
+        "description":  "Mặt kính vòm 3D tinh xảo, màn hình Actua 2000 nits, tích hợp sâu hệ sinh thái Fitbit đo tải tim mạch và bản đồ Google Maps ngoại tuyến.",
+        "name":  "Đồng hồ Thông minh Google Pixel Watch 3 45mm",
+        "price":  1890000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables"
+                         ],
+        "slug":  "dong-ho-google-pixel-watch-3-45mm",
+        "attributes":  {
+                           "brand":  "Google",
+                           "os":  "Wear OS 5 + Fitbit Premium",
+                           "size":  "45mm Aluminum",
+                           "display":  "Actua AMOLED 2000 nits"
+                       },
+        "created_at":  "2026-12-23T14:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_69"
+    },
+    {
+        "stock":  40,
+        "original_price":  1990000,
+        "thumbnail":  "https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "AW-SE3-44-SLV",
+        "description":  "Lựa chọn cân bằng hoàn hảo của Apple với đầy đủ tính năng theo dõi sức khỏe, phát hiện té ngã, chống nước 50m và đồng bộ iPhone tức thì.",
+        "name":  "Đồng hồ Thông minh Apple Watch SE Gen 3 44mm",
+        "price":  1490000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_wearables",
+                             "cat_promotions"
+                         ],
+        "slug":  "apple-watch-se-gen-3-44mm",
+        "attributes":  {
+                           "chip":  "Apple S9 SiP",
+                           "brand":  "Apple",
+                           "water_resistance":  "Chống nước 50m",
+                           "size":  "44mm Silver Aluminum"
+                       },
+        "created_at":  "2026-12-23T15:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_70"
+    },
+    {
+        "stock":  21,
+        "original_price":  1190000,
+        "thumbnail":  "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "WOO-80HE-ZNC",
+        "description":  "Ông vua bàn phím Esports với switch từ tính Lekker V2, True 8000Hz Polling Rate, Rapid Trigger siêu nhạy và phần mềm web Wootility không cần cài đặt.",
+        "name":  "Bàn phím cơ Custom Wooting 80HE Hall Effect",
+        "price":  890000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories",
+                             "cat_promotions"
+                         ],
+        "slug":  "ban-phim-co-wooting-80he-hall-effect",
+        "attributes":  {
+                           "switch":  "Lekker L60 V2 Hall Effect",
+                           "brand":  "Wooting",
+                           "layout":  "80% TKL Compact",
+                           "polling_rate":  "True 8000Hz"
+                       },
+        "created_at":  "2026-12-24T08:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_71"
+    },
+    {
+        "stock":  19,
+        "original_price":  990000,
+        "thumbnail":  "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "ROG-AZOTH-WL",
+        "description":  "Tích hợp màn hình OLED 2 inch hiển thị thông số hệ thống \u0026 ảnh GIF, Gasket Mount 3 lớp tiêu âm, đi kèm bộ kit lube switch chuyên nghiệp.",
+        "name":  "Bàn phím cơ Không dây ASUS ROG Azoth OLED Custom",
+        "price":  849000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories",
+                             "cat_desk_setup"
+                         ],
+        "slug":  "ban-phim-co-asus-rog-azoth-oled",
+        "attributes":  {
+                           "brand":  "ASUS ROG",
+                           "layout":  "75% Custom Gasket",
+                           "connectivity":  "Tri-mode SpeedNova 2.4GHz / BT / USB-C",
+                           "display":  "Màn hình OLED 2 inch"
+                       },
+        "created_at":  "2026-12-24T09:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_72"
+    },
+    {
+        "stock":  32,
+        "original_price":  699000,
+        "thumbnail":  "https://images.unsplash.com/photo-1586349906319-48d20e9d17e5?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "PLS-X2V2-BLK",
+        "description":  "Thiết kế đối xứng Claw Grip hoàn hảo nặng chỉ 53g, cảm biến PAW3395 26.000 DPI, switch quang học chống double-click và hỗ trợ 4K Dongle.",
+        "name":  "Chuột Gaming Siêu Nhẹ Pulsar X2V2 Wireless 53g",
+        "price":  529000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories",
+                             "cat_promotions"
+                         ],
+        "slug":  "chuot-gaming-pulsar-x2v2-wireless-53g",
+        "attributes":  {
+                           "switch":  "Optical Switch chống double-click",
+                           "brand":  "Pulsar",
+                           "sensor":  "PixArt PAW3395",
+                           "weight":  "53g Siêu nhẹ"
+                       },
+        "created_at":  "2026-12-24T10:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_73"
+    },
+    {
+        "stock":  26,
+        "original_price":  890000,
+        "thumbnail":  "https://images.unsplash.com/photo-1600080972464-8e5f35f63d08?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "MS-XBOX-ELITE2",
+        "description":  "Tay cầm Pro chuẩn cho PC \u0026 Xbox với cần Analog chỉnh lực căng, 4 nút gạt kim loại mặt lưng, báng cao su chống trượt và pin sạc 40 giờ kèm dock.",
+        "name":  "Tay cầm Chơi Game Xbox Elite Wireless Controller Series 2",
+        "price":  749000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_gaming",
+                             "cat_gaming_accessories"
+                         ],
+        "slug":  "tay-cam-xbox-elite-series-2",
+        "attributes":  {
+                           "brand":  "Microsoft",
+                           "compatibility":  "Windows PC, Xbox Series X|S, Mobile",
+                           "battery":  "40 giờ + Đế sạc từ tính",
+                           "features":  "Chỉnh lực căng Joystick"
+                       },
+        "created_at":  "2026-12-24T11:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_74"
+    },
+    {
+        "stock":  9,
+        "original_price":  2490000,
+        "thumbnail":  "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "HM-SAYL-BLK",
+        "description":  "Thiết kế tựa lưng 3D Intelligent không khung lấy cảm hứng từ cầu Cổng Vàng, ôm sát đường cong cột sống và giảm áp lực thắt lưng tuyệt đối.",
+        "name":  "Ghế Công Thái Học Herman Miller Sayl Ergonomic",
+        "price":  1890000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_promotions"
+                         ],
+        "slug":  "ghe-cong-thai-hoc-herman-miller-sayl",
+        "attributes":  {
+                           "brand":  "Herman Miller",
+                           "warranty":  "Bảo hành chính hãng 12 năm",
+                           "design":  "Tựa lưng 3D Intelligent Suspension",
+                           "max_load":  "159 kg"
+                       },
+        "created_at":  "2026-12-24T12:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_75"
+    },
+    {
+        "stock":  14,
+        "original_price":  1990000,
+        "thumbnail":  "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "GTC-DVARY-BF",
+        "description":  "Lẫy điều chỉnh nâng hạ \u0026 ngả lưng tích hợp ngay trên tay vịn 5D cực tiện lợi, lưới Wintex Hàn Quốc đàn hồi cao kèm gác chân ẩn thư giãn.",
+        "name":  "Ghế Công Thái Học GTChair Dvary Butterfly Cao Cấp",
+        "price":  1690000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_gaming"
+                         ],
+        "slug":  "ghe-cong-thai-hoc-gtchair-dvary-butterfly",
+        "attributes":  {
+                           "armrest":  "Tay vịn 5D tích hợp lẫy điều khiển",
+                           "brand":  "GTChair",
+                           "material":  "Lưới Wintex Hàn Quốc + Khung nhôm đúc",
+                           "recline":  "Ngả sâu 160° kèm gác chân"
+                       },
+        "created_at":  "2026-12-24T13:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_76"
+    },
+    {
+        "stock":  15,
+        "original_price":  2390000,
+        "thumbnail":  "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "FLX-E7PRO-160",
+        "description":  "Khung thép carbon dày chịu tải lên tới 160kg không rung lắc ngay cả ở độ cao tối đa, đi kèm khay giấu dây từ tính gọn đẹp và bảng điều khiển cảm ứng.",
+        "name":  "Bàn Nâng Hạ Thông Minh FlexiSpot E7 Pro Plus",
+        "price":  1790000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_promotions"
+                         ],
+        "slug":  "ban-nang-ha-flexispot-e7-pro-plus",
+        "attributes":  {
+                           "height_range":  "58cm – 123cm",
+                           "brand":  "FlexiSpot",
+                           "motor":  "Dual Motor 3 đốt chân tải 160kg",
+                           "size":  "160cm x 75cm Gỗ tần bì"
+                       },
+        "created_at":  "2026-12-24T14:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_77"
+    },
+    {
+        "stock":  55,
+        "original_price":  369000,
+        "thumbnail":  "https://images.unsplash.com/photo-1593642532744-d377ab507dc8?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "HPW-LSTAND-SLV",
+        "description":  "Nâng màn hình laptop ngang tầm mắt giúp chống gù cổ và đau vai gáy, trục xoay 360° linh hoạt kèm đệm silicone chống trầy xước MacBook.",
+        "name":  "Giá Đỡ Laptop Nhôm Nguyên Khối Ergonomic HyperWork",
+        "price":  279000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_office",
+                             "cat_ergonomic",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "slug":  "gia-do-laptop-nhom-ergonomic-hyperwork",
+        "attributes":  {
+                           "brand":  "HyperWork",
+                           "compatibility":  "Laptop \u0026 iPad 11 – 17 inch",
+                           "material":  "Hợp kim nhôm CNC Anodized",
+                           "feature":  "Đế xoay 360° tản nhiệt thoáng khí"
+                       },
+        "created_at":  "2026-12-24T15:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_78"
+    },
+    {
+        "stock":  48,
+        "original_price":  439000,
+        "thumbnail":  "https://images.unsplash.com/photo-1619953942547-233eab5a70d6?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "ANK-NANO-6IN1",
+        "description":  "Trạm cấp nguồn siêu mỏng cho bàn làm việc gồm 2 ổ cắm AC phía sau, 2 cổng USB-C 100W và 2 cổng USB-A cùng màn hình LCD theo dõi điện năng.",
+        "name":  "Ổ Cắm Điện \u0026 Trạm Sạc Bàn Anker Nano 100W 6-in-1",
+        "price":  329000,
+        "is_featured":  false,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_office",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "slug":  "o-cam-tram-sac-ban-anker-nano-100w",
+        "attributes":  {
+                           "output":  "100W USB-C PD + 2 ổ AC",
+                           "brand":  "Anker",
+                           "safety":  "ActiveShield 2.0 chống quá tải",
+                           "design":  "Siêu mỏng đặt gọn trên bàn"
+                       },
+        "created_at":  "2026-12-24T16:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_79"
+    },
+    {
+        "stock":  44,
+        "original_price":  599000,
+        "thumbnail":  "https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=800\u0026auto=format\u0026fit=crop\u0026q=80",
+        "sku":  "CUK-P23-25K-210W",
+        "description":  "Pin dự phòng công suất khủng 210W có màn hình màu TFT hiển thị đồ thị dòng sạc, sạc nhanh 140W cho MacBook Pro 16\" và được mang lên máy bay.",
+        "name":  "Pin Sạc Dự Phòng Cuktech 20 25000mAh Sạc Laptop 210W",
+        "price":  449000,
+        "is_featured":  true,
+        "category_ids":  [
+                             "cat_electronics",
+                             "cat_office",
+                             "cat_desk_setup",
+                             "cat_promotions"
+                         ],
+        "slug":  "pin-sac-du-phong-cuktech-20-25000mah-210w",
+        "attributes":  {
+                           "capacity":  "25.000mAh (90Wh Chuẩn hàng không)",
+                           "brand":  "Cuktech",
+                           "display":  "Màn hình màu TFT 1.54 inch",
+                           "output":  "Max 210W (Single USB-C 140W PD 3.1)"
+                       },
+        "created_at":  "2026-12-24T17:00:00.000Z",
+        "status":  "active",
+        "_id":  "prd_80"
+    }
+]

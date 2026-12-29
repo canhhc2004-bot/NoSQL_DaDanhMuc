@@ -1,0 +1,111 @@
+
+### Hiển thị tất cả Sản phẩm (thuộc mọi danh mục)
+GET http://localhost:3000/api/products HTTP/1.1
+
+### Hiển thị sản phẩm thuộc BẤT KỲ danh mục nào trong danh sách ($in)
+GET http://localhost:3000/api/products?categories=cat_laptops,cat_gaming,cat_office&mode=any HTTP/1.1
+
+### 1. Kiểm tra kết nối Local + MongoDB Atlas
+GET http://localhost:3000/api/health HTTP/1.1
+
+### 2. Đăng nhập Khách hàng mẫu
+POST http://localhost:3000/api/auth/login HTTP/1.1
+content-type: application/json
+
+{
+    "email": "hoang.le@gmail.com",
+    "password": "customer123"
+}
+
+### 3. Lấy danh sách Danh mục (Cha - Con)
+GET http://localhost:3000/api/categories HTTP/1.1
+
+### 4. Thêm Danh mục mới
+POST http://localhost:3000/api/categories HTTP/1.1
+content-type: application/json
+
+{
+    "_id": "cat_test_01",
+    "name": "Máy ảnh & Quay phim",
+    "parent_id": "cat_electronics",
+    "description": "Danh mục thử nghiệm"
+}
+
+### 5. Sửa Danh mục
+PUT http://localhost:3000/api/categories/cat_test_01 HTTP/1.1
+content-type: application/json
+
+{
+    "name": "Máy ảnh Mirrorless",
+    "parent_id": "cat_electronics",
+    "description": "Đã cập nhật tên danh mục"
+}
+
+### 6. Xóa Danh mục
+DELETE http://localhost:3000/api/categories/cat_test_01 HTTP/1.1
+content-type: application/json
+
+### 7. Thêm Sản phẩm gắn nhiều danh mục
+POST http://localhost:3000/api/products HTTP/1.1
+content-type: application/json
+
+{
+    "_id": "prd_test_01",
+    "name": "Chuột Gaming Test Local",
+    "sku": "TEST-01",
+    "price": 1890000,
+    "original_price": 2190000,
+    "stock": 15,
+    "category_ids": ["cat_electronics", "cat_gaming", "cat_gaming_accessories"],
+    "is_featured": true,
+    "thumbnail": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&auto=format&fit=crop&q=80",
+    "description": "Sản phẩm mẫu gắn 3 danh mục",
+    "attributes": {
+        "brand": "Logitech"
+    }
+}
+
+### 8. Sửa Sản phẩm
+PUT http://localhost:3000/api/products/prd_test_01 HTTP/1.1
+content-type: application/json
+
+{
+    "price": 1750000,
+    "stock": 12,
+    "category_ids": ["cat_electronics", "cat_gaming", "cat_office"]
+}
+
+### 9. Xóa Sản phẩm
+DELETE http://localhost:3000/api/products/prd_test_01 HTTP/1.1
+content-type: application/json
+
+### 10. Lọc sản phẩm đa danh mục ($all & $in)
+GET http://localhost:3000/api/products?categories=cat_laptops,cat_gaming&mode=all HTTP/1.1
+
+### 11. Đặt đơn hàng mới
+POST http://localhost:3000/api/orders HTTP/1.1
+content-type: application/json
+
+{
+    "user_id": "usr_cust_01",
+    "customer_email": "hoang.le@gmail.com",
+    "customer_name": "Lê Minh Hoàng",
+    "customer_phone": "0912345678",
+    "customer_address": "128 Nguyễn Thị Minh Khai, Quận 3, TP.HCM",
+    "items": [
+        {
+            "product_id": "prd_03",
+            "product_name": "Tai nghe chống ồn Sony WH-1000XM6 Wireless",
+            "sku": "SONY-XM6-BLK",
+            "price": 8490000,
+            "quantity": 1,
+            "thumbnail": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80"
+        }
+    ]
+}
+
+### 12. Thống kê Doanh thu & Aggregation nâng cao
+GET http://localhost:3000/api/stats HTTP/1.1
+
+### 13. Chạy trực tiếp Aggregation ($unwind, $group, $lookup)
+GET http://localhost:3000/api/analytics/aggregation HTTP/1.1

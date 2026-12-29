@@ -1,0 +1,19 @@
+{
+  "name": "danosql-multicategory-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hệ thống quản lý danh mục sản phẩm đa danh mục cho trang thương mại điện tử Điện Máy Mini (Next.js + Hono Cloudflare + MongoDB Atlas)",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=apps/web run dev",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "dev:api": "npm --workspace=apps/api run dev",
+    "build": "npm --workspace=apps/web run build",
+    "build:cf": "node apps/web/scripts/build-cloudflare.mjs",
+    "deploy:cf": "node apps/web/scripts/build-cloudflare.mjs && npx --prefix apps/web wrangler pages deploy apps/web/out --project-name=dien-may-mini --branch=main",
+    "deploy:api": "npm --workspace=apps/api run deploy",
+    "seed": "node apps/api/database/seed-atlas.mjs"
+  }
+}

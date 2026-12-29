@@ -1,0 +1,17 @@
+name = "dien-may-mini"
+pages_build_output_dir = "apps/web/out"
+compatibility_date = "2026-08-04"
+compatibility_flags = ["nodejs_compat"]
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "BACKUP_DB"
+database_name = "dien-may-mini-backup-db"
+database_id = "189211f0-4d9d-410b-9969-a7f8802b793d"
+
+[vars]
+MONGODB_DATABASE = "ecommerce_multicat_db"
+CF_EMBEDDING_MODEL = "@cf/baai/bge-m3"
+CF_LLM_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"

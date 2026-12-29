@@ -1,0 +1,11 @@
+name = "danosql-ecommerce-api"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+[vars]
+MONGODB_DATA_SOURCE = "Cluster0"
+MONGODB_DATABASE = "ecommerce_multicat_db"
+# Điền MONGODB_DATA_API_URL và MONGODB_DATA_API_KEY trong file .dev.vars hoặc Cloudflare Secret
+# Nếu để trống, Worker tự động sử dụng dữ liệu mẫu (Mock Data) trên bộ nhớ Edge để dễ dàng kiểm thử.
+MONGODB_DATA_API_URL = ""
+

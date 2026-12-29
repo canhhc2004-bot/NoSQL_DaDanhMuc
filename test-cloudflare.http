@@ -1,0 +1,30 @@
+### 1. Kiểm tra kết nối Cloudflare + MongoDB Atlas
+GET https://dien-may-mini.pages.dev/api/health HTTP/1.1
+
+### 2. Đăng nhập Quản trị viên (Admin)
+POST https://dien-may-mini.pages.dev/api/auth/login HTTP/1.1
+content-type: application/json
+
+{
+    "email": "admin@danosql-shop.vn",
+    "password": "admin123"
+}
+
+### 3. Lấy danh sách Danh mục (Cây Cha - Con)
+GET https://dien-may-mini.pages.dev/api/categories HTTP/1.1
+
+### 4. Lấy danh sách Sản phẩm
+GET https://dien-may-mini.pages.dev/api/products HTTP/1.1
+
+### 5. Lọc sản phẩm kết hợp nhiều danh mục ($all)
+GET https://dien-may-mini.pages.dev/api/products?categories=cat_laptops,cat_gaming,cat_promotions&mode=all HTTP/1.1
+
+### 6. Lấy danh sách Đơn hàng
+GET https://dien-may-mini.pages.dev/api/orders HTTP/1.1
+
+### 7. Thống kê Doanh thu & Aggregation (Admin)
+GET https://dien-may-mini.pages.dev/api/stats HTTP/1.1
+
+### 8. Aggregation nâng cao ($unwind, $group, $lookup)
+GET https://dien-may-mini.pages.dev/api/analytics/aggregation HTTP/1.1
+

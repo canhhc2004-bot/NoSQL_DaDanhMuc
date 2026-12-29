@@ -1,0 +1,53 @@
+[
+  {
+    "_id": "usr_admin_01",
+    "full_name": "Nguyễn Quản Trị",
+    "email": "admin@danosql-shop.vn",
+    "password_hash": "admin123",
+    "role": "admin",
+    "status": "active",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
+    "created_at": "2026-01-10T08:00:00.000Z"
+  },
+  {
+    "_id": "usr_editor_02",
+    "full_name": "Trần Biên Tập",
+    "email": "editor@danosql-shop.vn",
+    "password_hash": "editor123",
+    "role": "admin",
+    "status": "active",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&auto=format&fit=crop&q=80",
+    "created_at": "2026-02-15T09:30:00.000Z"
+  },
+  {
+    "_id": "usr_cust_01",
+    "full_name": "Lê Minh Hoàng",
+    "email": "hoang.le@gmail.com",
+    "password_hash": "customer123",
+    "role": "customer",
+    "status": "active",
+    "avatar": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=200&auto=format&fit=crop&q=80",
+    "created_at": "2026-03-01T14:20:00.000Z"
+  },
+  {
+    "_id": "usr_cust_02",
+    "full_name": "Phạm Thu Hà",
+    "email": "thuha.pham@gmail.com",
+    "password_hash": "customer123",
+    "role": "customer",
+    "status": "active",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&auto=format&fit=crop&q=80",
+    "created_at": "2026-03-12T10:15:00.000Z"
+  },
+  {
+    "_id": "usr_cust_03",
+    "full_name": "Vũ Quốc Khánh",
+    "email": "khanh.vu@outlook.com",
+    "password_hash": "customer123",
+    "role": "customer",
+    "status": "locked",
+    "avatar": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=200&auto=format&fit=crop&q=80",
+    "created_at": "2026-04-05T16:45:00.000Z"
+  }
+]
+
