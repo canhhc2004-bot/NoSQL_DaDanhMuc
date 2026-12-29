@@ -98,7 +98,7 @@ interface TechRagChatbotProps {
 const INITIAL_SUGGESTIONS = [
   'Tư vấn laptop học tập & văn phòng',
   'Sản phẩm Gaming nào đang Flash Sale?',
-  'Chính sách Freeship, Voucher & Đổi trả 30 ngày?',
+  'Chính sách Freeship, Voucher & Hoàn hàng 7 ngày?',
   'Kiểm tra đơn hàng của tôi',
 ];
 
@@ -115,7 +115,7 @@ function createWelcomeMessage(user: User | null): ChatMessageItem {
   return {
     id: 'welcome',
     role: 'assistant',
-    content: `${greet} Mình là **Trợ lý AI ShopMini** (ứng dụng kiến trúc **RAG Vector DB + LLM**).\n\nMình có thể giúp bạn:\n• Tư vấn **Laptop, Màn hình, Gaming Gear, Phụ kiện** theo đúng nhu cầu đa danh mục\n• Giải đáp **Voucher giảm giá**, **Freeship từ 500K**, **Đổi trả 30 ngày & Bảo hành 24T**\n• **Tra cứu đơn hàng thời gian thực** theo Mã đơn (\`DH-2026-...\`) hoặc SĐT 10 số`,
+    content: `${greet} Mình là **Trợ lý AI ShopMini** (ứng dụng kiến trúc **RAG Vector DB + LLM**).\n\nMình có thể giúp bạn:\n• Tư vấn **Laptop, Màn hình, Gaming Gear, Phụ kiện** theo đúng nhu cầu đa danh mục\n• Giải đáp **Voucher giảm giá**, **Freeship từ 500K**, **Hoàn hàng 7 ngày & Bảo hành 24T**\n• **Tra cứu đơn hàng thời gian thực** theo Mã đơn (\`DH-2026-...\`) hoặc SĐT 10 số`,
     suggestions: INITIAL_SUGGESTIONS,
     createdAt: new Date().toISOString(),
   };

@@ -2809,7 +2809,7 @@ export default function UnifiedEcommerceWorkspace({
       badge: '🚚 Giao nhanh 2H Nội thành',
       titleLine1: 'Chính hãng 100%',
       titleLine2: 'Trả góp 0% lãi suất',
-      subtitle: 'Miễn phí vận chuyển đơn từ 500K • Đổi mới 30 ngày • Bảo hành 24 tháng',
+      subtitle: 'Miễn phí vận chuyển đơn từ 500K • Hoàn hàng 7 ngày • Bảo hành 24 tháng',
       discountTag: 'Voucher VIP',
       discountValue: '-500K',
       ctaText: 'Săn Flash Sale',
@@ -5956,7 +5956,7 @@ export default function UnifiedEcommerceWorkspace({
                             <BadgeCheck className="w-3.5 h-3.5 text-emerald-600" /> Chính hãng 100%
                           </span>
                           <span className="inline-flex items-center gap-1">
-                            <RotateCcw className="w-3.5 h-3.5 text-[#7c3aed]" /> Đổi trả 30 ngày
+                            <RotateCcw className="w-3.5 h-3.5 text-[#7c3aed]" /> Hoàn hàng 7 ngày
                           </span>
                         </div>
                       </div>
@@ -9104,7 +9104,7 @@ export default function UnifiedEcommerceWorkspace({
                 </h4>
                 <ul className="space-y-2 text-slate-700">
                   <li>Chính sách bảo hành chính hãng 24 tháng</li>
-                  <li>Chính sách đổi trả miễn phí trong 30 ngày</li>
+                  <li>Chính sách hoàn hàng / đổi trả trong 7 ngày</li>
                   <li>Hướng dẫn mua trả góp 0% lãi suất</li>
                   <li>Giao hàng hỏa tốc 2 giờ nội thành</li>
                   <li>Bảo mật thông tin khách hàng</li>
@@ -9494,7 +9494,7 @@ export default function UnifiedEcommerceWorkspace({
                     setDetailModalOpen(false);
                     navigateSection('overview');
                   }}
-                  className="hover:text-[#2f80ed] font-medium shrink-0"
+                  className="hover:text-[#7c3aed] font-medium shrink-0"
                 >
                   Trang chủ
                 </button>
@@ -9507,7 +9507,7 @@ export default function UnifiedEcommerceWorkspace({
                         setDetailModalOpen(false);
                         selectSingleCategory(selectedProduct.categories![0]._id);
                       }}
-                      className="hover:text-[#2f80ed] font-medium truncate max-w-[140px] sm:max-w-[200px]"
+                      className="hover:text-[#7c3aed] font-medium truncate max-w-[140px] sm:max-w-[200px]"
                     >
                       {selectedProduct.categories[0].name}
                     </button>
@@ -9649,7 +9649,7 @@ export default function UnifiedEcommerceWorkspace({
                                   />
                                 ))}
                               </div>
-                              <span className="font-bold text-[#2f80ed] ml-0.5">
+                              <span className="font-bold text-[#7c3aed] ml-0.5">
                                 {totalRevs > 0
                                   ? `${computedAvg.toFixed(1)} (${totalRevs} đánh giá)`
                                   : 'Chưa có đánh giá'}
@@ -9718,7 +9718,7 @@ export default function UnifiedEcommerceWorkspace({
                                 <span className="px-2.5 py-1 rounded-lg bg-amber-400 text-slate-900 text-xs font-extrabold shadow-sm">
                                   Trả góp 0%
                                 </span>
-                                <span className="px-2.5 py-1 rounded-lg bg-[#2f80ed] text-white text-xs font-bold shadow-sm">
+                                <span className="px-2.5 py-1 rounded-lg bg-[#7c3aed] text-white text-xs font-bold shadow-sm">
                                   Chính hãng 100%
                                 </span>
                               </div>
@@ -9729,7 +9729,7 @@ export default function UnifiedEcommerceWorkspace({
                               )}
                             </div>
                             <div className="flex flex-wrap items-center justify-center gap-3 text-[11px] font-semibold text-slate-500 pt-1">
-                              <span className="inline-flex items-center gap-1 text-[#2f80ed]">
+                              <span className="inline-flex items-center gap-1 text-[#7c3aed]">
                                 <ImageIcon className="w-3.5 h-3.5" /> Hình ảnh sản phẩm thực tế
                               </span>
                               <span>•</span>
@@ -9739,23 +9739,23 @@ export default function UnifiedEcommerceWorkspace({
                             </div>
                           </div>
 
-                          {/* Khung "ShopMini cam kết" (4 ô biểu tượng xanh chuẩn Điện Máy Xanh) */}
+                          {/* Khung "ShopMini cam kết" */}
                           <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm space-y-3.5">
                             <h4 className="text-sm font-extrabold text-slate-900">
                               ShopMini cam kết
                             </h4>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs text-slate-700">
                               <div className="flex items-start gap-2.5">
-                                <div className="w-8 h-8 rounded-full bg-violet-50 text-[#2f80ed] border border-violet-200 flex items-center justify-center shrink-0">
+                                <div className="w-8 h-8 rounded-full bg-violet-50 text-[#7c3aed] border border-violet-200 flex items-center justify-center shrink-0">
                                   <RotateCcw className="w-4 h-4" />
                                 </div>
                                 <p className="leading-relaxed">
-                                  <strong>Hư gì đổi nấy 12 tháng</strong> tại hệ thống toàn quốc
-                                  (miễn phí đổi trả trong 30 ngày đầu).
+                                  <strong>Hoàn hàng / Đổi trả 7 ngày</strong> miễn phí nếu lỗi kỹ
+                                  thuật, hư hỏng vận chuyển, giao sai hoặc không đúng mô tả.
                                 </p>
                               </div>
                               <div className="flex items-start gap-2.5">
-                                <div className="w-8 h-8 rounded-full bg-violet-50 text-[#2f80ed] border border-violet-200 flex items-center justify-center shrink-0">
+                                <div className="w-8 h-8 rounded-full bg-violet-50 text-[#7c3aed] border border-violet-200 flex items-center justify-center shrink-0">
                                   <ShieldCheck className="w-4 h-4" />
                                 </div>
                                 <p className="leading-relaxed">
@@ -9764,7 +9764,7 @@ export default function UnifiedEcommerceWorkspace({
                                 </p>
                               </div>
                               <div className="flex items-start gap-2.5">
-                                <div className="w-8 h-8 rounded-full bg-violet-50 text-[#2f80ed] border border-violet-200 flex items-center justify-center shrink-0">
+                                <div className="w-8 h-8 rounded-full bg-violet-50 text-[#7c3aed] border border-violet-200 flex items-center justify-center shrink-0">
                                   <Package className="w-4 h-4" />
                                 </div>
                                 <p className="leading-relaxed">
@@ -9773,7 +9773,7 @@ export default function UnifiedEcommerceWorkspace({
                                 </p>
                               </div>
                               <div className="flex items-start gap-2.5">
-                                <div className="w-8 h-8 rounded-full bg-violet-50 text-[#2f80ed] border border-violet-200 flex items-center justify-center shrink-0">
+                                <div className="w-8 h-8 rounded-full bg-violet-50 text-[#7c3aed] border border-violet-200 flex items-center justify-center shrink-0">
                                   <Truck className="w-4 h-4" />
                                 </div>
                                 <p className="leading-relaxed">
@@ -9944,7 +9944,7 @@ export default function UnifiedEcommerceWorkspace({
                                             style={{ width: `${pct}%` }}
                                           />
                                         </div>
-                                        <span className="w-12 text-right text-[11px] font-bold text-[#2f80ed] shrink-0">
+                                        <span className="w-12 text-right text-[11px] font-bold text-[#7c3aed] shrink-0">
                                           {pct}%
                                         </span>
                                       </button>
@@ -9961,8 +9961,8 @@ export default function UnifiedEcommerceWorkspace({
                                   onClick={() => setReviewStarFilter('all')}
                                   className={`px-3 py-1 rounded-full text-xs font-bold border transition ${
                                     reviewStarFilter === 'all'
-                                      ? 'bg-[#2f80ed] text-white border-[#2f80ed]'
-                                      : 'bg-white text-slate-600 border-slate-200 hover:border-[#2f80ed]'
+                                      ? 'bg-[#7c3aed] text-white border-[#7c3aed]'
+                                      : 'bg-white text-slate-600 border-slate-200 hover:border-[#7c3aed]'
                                   }`}
                                 >
                                   Tất cả ({totalRevs})
@@ -10010,7 +10010,7 @@ export default function UnifiedEcommerceWorkspace({
                                   <div key={rev._id} className="py-3.5 first:pt-1 last:pb-0 space-y-1.5 text-xs">
                                     <div className="flex flex-wrap items-center justify-between gap-2">
                                       <div className="flex items-center gap-2">
-                                        <div className="w-7 h-7 rounded-full bg-[#2f80ed] text-white font-bold text-xs flex items-center justify-center shrink-0">
+                                        <div className="w-7 h-7 rounded-full bg-[#7c3aed] text-white font-bold text-xs flex items-center justify-center shrink-0">
                                           {(rev.customer_name || 'K').trim().charAt(0).toUpperCase()}
                                         </div>
                                         <span className="font-bold text-slate-900">
@@ -10059,13 +10059,14 @@ export default function UnifiedEcommerceWorkspace({
                         </div>
 
                         {/* CỘT PHẢI (5 CỘT — STICKY): Giá Online Rẻ Quá + Hộp Khuyến mãi 1-2-3 + Nút Cam MUA NGAY */}
+                        {/* CỘT PHẢI (5 CỘT — STICKY): Giá Online Rẻ Quá + Hộp Khuyến mãi 1-2-3 + Nút Cam MUA NGAY */}
                         <div className="lg:col-span-5 space-y-4 lg:sticky lg:top-16">
-                          {/* Khung Giá "Online Giá Rẻ Quá" */}
-                          <div className="rounded-2xl overflow-hidden border border-[#2f80ed]/30 bg-white shadow-sm">
-                            <div className="px-4 py-2.5 bg-gradient-to-r from-[#2f80ed] to-[#1a5fd0] text-white flex items-center justify-between gap-2">
+                          {/* Khung Giá Ưu Đãi ShopMini */}
+                          <div className="rounded-2xl overflow-hidden border border-violet-200 bg-white shadow-sm">
+                            <div className="px-4 py-2.5 bg-gradient-to-r from-[#7c3aed] to-[#5b21b6] text-white flex items-center justify-between gap-2">
                               <span className="text-xs font-extrabold uppercase tracking-wide flex items-center gap-1.5">
                                 <Zap className="w-4 h-4 fill-amber-300 text-amber-300" />
-                                Online Giá Rẻ Quá
+                                Giá Ưu Đãi Online ShopMini
                               </span>
                               <span className="text-[11px] font-mono font-bold bg-white/20 px-2 py-0.5 rounded-md">
                                 {flashHours}:{flashMins}:{flashSecs}
@@ -10112,44 +10113,47 @@ export default function UnifiedEcommerceWorkspace({
                             </div>
                           </div>
 
-                          <div className="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
-                            <div className="px-4 py-2.5 bg-slate-50 border-b border-slate-200">
-                              <p className="text-xs font-extrabold text-slate-900 uppercase flex items-center gap-1.5">
-                                <Ticket className="w-4 h-4 text-[#d0021c]" />
-                                <span>Khuyến mãi</span>
+                          <div className="rounded-2xl overflow-hidden border border-violet-100 bg-white shadow-sm">
+                            <div className="px-4 py-2.5 bg-violet-50/70 border-b border-violet-100">
+                              <p className="text-xs font-extrabold text-[#4c1d95] uppercase flex items-center gap-1.5">
+                                <Ticket className="w-4 h-4 text-[#7c3aed]" />
+                                <span>Ưu đãi & Mã giảm giá đang áp dụng</span>
                               </p>
                               <p className="text-[11px] text-slate-500 mt-0.5">
-                                Giá và khuyến mãi dự kiến áp dụng đến 23:59 hôm nay
+                                Đồng bộ tự động từ hệ thống Voucher ShopMini (bấm mã để sao chép)
                               </p>
                             </div>
                             <div className="p-4 space-y-2.5 text-xs text-slate-700">
+                              {AVAILABLE_VOUCHERS.slice(0, 4).map((v, vIdx) => (
+                                <div key={`dtl-vch-${v.code}`} className="flex items-start gap-2.5">
+                                  <span className="w-5 h-5 rounded-full bg-[#7c3aed] text-white text-[11px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                                    {vIdx + 1}
+                                  </span>
+                                  <p className="leading-relaxed">
+                                    Mã{' '}
+                                    <button
+                                      type="button"
+                                      onClick={() => {
+                                        navigator.clipboard?.writeText(v.code).catch(() => {});
+                                        setVoucherInput(v.code);
+                                        showNotice(`Đã sao chép mã giảm giá ${v.code}!`);
+                                      }}
+                                      className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-violet-50 border border-dashed border-[#7c3aed] text-[#6d28d9] font-mono font-extrabold hover:bg-violet-100 transition"
+                                    >
+                                      <span>{v.code}</span>
+                                      <Copy className="w-3 h-3 opacity-70" />
+                                    </button>{' '}
+                                    — {v.label} (đơn từ {formatVND(v.minOrder)}).
+                                  </p>
+                                </div>
+                              ))}
                               <div className="flex items-start gap-2.5">
-                                <span className="w-5 h-5 rounded-full bg-[#2f80ed] text-white text-[11px] font-bold flex items-center justify-center shrink-0 mt-0.5">
-                                  1
+                                <span className="w-5 h-5 rounded-full bg-[#7c3aed] text-white text-[11px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                                  {Math.min(AVAILABLE_VOUCHERS.length, 4) + 1}
                                 </span>
                                 <p className="leading-relaxed">
-                                  Nhập mã <strong className="text-[#d0021c]">DIENMAY50K</strong>{' '}
-                                  giảm ngay <strong>50.000₫</strong> cho đơn hàng từ 500.000₫.
-                                </p>
-                              </div>
-                              <div className="flex items-start gap-2.5">
-                                <span className="w-5 h-5 rounded-full bg-[#2f80ed] text-white text-[11px] font-bold flex items-center justify-center shrink-0 mt-0.5">
-                                  2
-                                </span>
-                                <p className="leading-relaxed">
-                                  Nhập mã <strong className="text-[#d0021c]">FLASH100K</strong>{' '}
-                                  giảm <strong>100.000₫</strong> (đơn từ 3 triệu) hoặc{' '}
-                                  <strong className="text-[#d0021c]">VIP5</strong> giảm{' '}
-                                  <strong>5%</strong> tối đa 500.000₫.
-                                </p>
-                              </div>
-                              <div className="flex items-start gap-2.5">
-                                <span className="w-5 h-5 rounded-full bg-[#2f80ed] text-white text-[11px] font-bold flex items-center justify-center shrink-0 mt-0.5">
-                                  3
-                                </span>
-                                <p className="leading-relaxed">
-                                  <strong>Miễn phí giao hàng nhanh 2H</strong> toàn nội thành &
-                                  tặng gói cài đặt, vệ sinh máy 12 tháng.
+                                  <strong>Miễn phí giao hàng toàn quốc</strong> đơn từ 500.000₫ &
+                                  hỗ trợ cài đặt, vệ sinh máy miễn phí 12 tháng.
                                 </p>
                               </div>
                             </div>
@@ -10245,30 +10249,30 @@ export default function UnifiedEcommerceWorkspace({
                               </div>
                             </div>
 
-                            {/* Nút Cam MUA NGAY đặc trưng Điện Máy Xanh */}
+                            {/* Nút MUA NGAY đồng bộ tông Tím ShopMini */}
                             <button
                               type="button"
                               onClick={() => {
                                 addToCart(selectedProduct, detailQuantity, true);
                                 setDetailModalOpen(false);
                               }}
-                              className="w-full py-3 px-4 rounded-xl bg-[#fb6e2e] hover:bg-[#e85d1e] text-white transition shadow-md shadow-orange-200/70 flex flex-col items-center justify-center"
+                              className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#7c3aed] to-[#6d28d9] hover:from-[#6d28d9] hover:to-[#5b21b6] text-white transition shadow-md shadow-violet-500/25 flex flex-col items-center justify-center"
                             >
                               <span className="text-sm font-extrabold uppercase tracking-wide flex items-center gap-1.5">
                                 <Zap className="w-4 h-4 fill-white" />
                                 MUA NGAY ({formatVND(selectedProduct.price * detailQuantity)})
                               </span>
-                              <span className="text-[11px] font-medium text-orange-100 mt-0.5">
-                                Giao tận nơi nhanh 2H hoặc nhận tại siêu thị
+                              <span className="text-[11px] font-medium text-violet-100 mt-0.5">
+                                Giao tận nơi nhanh 2H hoặc nhận tại Showroom
                               </span>
                             </button>
 
-                            {/* 2 nút phụ bên dưới chuẩn DMX */}
+                            {/* 2 nút phụ bên dưới */}
                             <div className="grid grid-cols-2 gap-2">
                               <button
                                 type="button"
                                 onClick={() => addToCart(selectedProduct, detailQuantity, false)}
-                                className="py-2.5 px-3 rounded-xl bg-white text-[#2f80ed] border-2 border-[#2f80ed] hover:bg-violet-50 font-extrabold text-xs transition flex items-center justify-center gap-1.5"
+                                className="py-2.5 px-3 rounded-xl bg-white text-[#7c3aed] border-2 border-[#7c3aed] hover:bg-violet-50 font-extrabold text-xs transition flex items-center justify-center gap-1.5"
                               >
                                 <ShoppingCart className="w-4 h-4 shrink-0" />
                                 <span>THÊM VÀO GIỎ</span>
@@ -10290,13 +10294,13 @@ export default function UnifiedEcommerceWorkspace({
 
                             <p className="text-center text-xs text-slate-500 pt-1">
                               Gọi đặt mua{' '}
-                              <strong className="text-[#2f80ed]">1900 8888</strong> (7:30 – 22:00)
+                              <strong className="text-[#7c3aed]">1900 8888</strong> (7:30 – 22:00)
                             </p>
                           </div>
                         </div>
                       </div>
 
-                      {/* Sản phẩm tương tự cùng danh mục (hàng 4 cột ngang chuẩn DMX) */}
+                      {/* Sản phẩm tương tự cùng danh mục */}
                       {relatedProducts.length > 0 && (
                         <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm space-y-3.5">
                           <h4 className="text-sm font-extrabold text-slate-900">
@@ -10307,7 +10311,7 @@ export default function UnifiedEcommerceWorkspace({
                               <div
                                 key={rel._id}
                                 onClick={() => openProductDetail(rel._id)}
-                                className="p-3 rounded-xl border border-slate-200/80 hover:border-[#2f80ed] hover:shadow-md cursor-pointer transition space-y-2 bg-white group"
+                                className="p-3 rounded-xl border border-slate-200/80 hover:border-[#7c3aed] hover:shadow-md cursor-pointer transition space-y-2 bg-white group"
                               >
                                 <div className="aspect-[4/3] rounded-lg overflow-hidden bg-slate-50">
                                   <img
@@ -10316,7 +10320,7 @@ export default function UnifiedEcommerceWorkspace({
                                     className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                                   />
                                 </div>
-                                <p className="text-xs font-bold text-slate-800 group-hover:text-[#2f80ed] line-clamp-2 min-h-[2rem]">
+                                <p className="text-xs font-bold text-slate-800 group-hover:text-[#7c3aed] line-clamp-2 min-h-[2rem]">
                                   {rel.name}
                                 </p>
                                 <p className="text-xs font-extrabold text-[#d0021c]">

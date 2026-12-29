@@ -247,7 +247,7 @@ function buildOutOfScopeSuggestions(): string[] {
   return [
     'Tư vấn laptop học tập & văn phòng',
     'Sản phẩm Gaming nào đang Flash Sale?',
-    'Chính sách Freeship, Voucher & Đổi trả 30 ngày?',
+    'Chính sách Freeship, Voucher & Hoàn hàng 7 ngày?',
     'Kiểm tra đơn hàng của tôi',
   ];
 }
@@ -444,8 +444,8 @@ export async function handleTechChat(
       recommendedProducts: [],
       matchedOrders,
       suggestions: [
-        'Chính sách đổi trả 30 ngày & bảo hành?',
-        'Tại sao chưa thấy nút đánh giá sản phẩm?',
+        'Chính sách hoàn hàng 7 ngày & bảo hành?',
+        'Khi nào tôi có thể đánh giá sản phẩm?',
         'Gợi ý sản phẩm đang Flash Sale hôm nay',
       ],
       rag: {
@@ -662,7 +662,7 @@ export async function handleTechChat(
     intent === 'product_recommend'
       ? [
           'Mã giảm giá Voucher & Freeship áp dụng thế nào?',
-          'Chính sách bảo hành 24T & đổi trả 30 ngày?',
+          'Chính sách bảo hành 24T & hoàn hàng 7 ngày?',
           'Gợi ý thêm sản phẩm đang Flash Sale',
         ]
       : intent === 'multicat_guide'

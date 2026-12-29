@@ -179,7 +179,7 @@ export const FAQ_200_ITEMS: FaqItem[] = [
     id: 'faq-022',
     topic: 'payment',
     q: 'Số tài khoản ngân hàng chuyển khoản của ShopMini là gì?',
-    a: 'Thông tin chuyển khoản chính thức: Ngân hàng **MB Bank (Quân Đội)** — Số tài khoản: **`0988 686 888`** — Chủ tài khoản: **DIEN MAY MINI OFFICIAL** — Nội dung: Mã đơn hàng + SĐT.',
+    a: 'Thông tin chuyển khoản chính thức: Ngân hàng **MB Bank (Quân Đội)** — Số tài khoản: **`0988 686 888`** — Chủ tài khoản: **SHOPMINI OFFICIAL** — Nội dung: Mã đơn hàng + SĐT.',
     tags: ['so tai khoan', 'stk', 'chuyen khoan', 'mb bank', 'vietqr'],
   },
   {
@@ -488,7 +488,7 @@ export const FAQ_200_ITEMS: FaqItem[] = [
     id: 'faq-065',
     topic: 'warranty',
     q: 'Tôi ở tỉnh xa không gần Showroom thì gửi bảo hành bằng cách nào?',
-    a: 'Bạn chỉ cần gọi **Hotline 1900 8888**, ShopMini sẽ hướng dẫn gửi máy về trung tâm bảo hành gần nhất hoặc **hỗ trợ thu hồi tận nhà qua chuyển phát** (miễn phí vận chuyển 2 chiều nếu lỗi trong 30 ngày đầu).',
+    a: 'Bạn chỉ cần gọi **Hotline 1900 8888**, ShopMini sẽ hướng dẫn gửi máy về trung tâm bảo hành gần nhất hoặc **hỗ trợ thu hồi tận nhà qua chuyển phát** (miễn phí vận chuyển 2 chiều nếu phát sinh lỗi đủ điều kiện hoàn hàng trong 7 ngày đầu).',
     tags: ['bao hanh tinh xa', 'gui bao hanh', 'o tinh bao hanh sao'],
   },
   {
@@ -509,7 +509,7 @@ export const FAQ_200_ITEMS: FaqItem[] = [
     id: 'faq-068',
     topic: 'warranty',
     q: 'Màn hình bị điểm chết (dead pixel) hoặc hở sáng có được đổi mới không?',
-    a: 'Trong **30 ngày đầu**, nếu màn hình gặp lỗi sọc màn, lỗi hiển thị hoặc điểm chết vượt quy chuẩn của hãng (LG/Dell/ASUS), ShopMini hỗ trợ **đổi mới 1 đổi 1 miễn phí**.',
+    a: 'Trong **7 ngày đầu**, nếu màn hình gặp lỗi sọc màn, lỗi hiển thị, vỡ do vận chuyển hoặc điểm chết vượt quy chuẩn của hãng (LG/Dell/ASUS), ShopMini hỗ trợ **hoàn hàng / đổi mới 1 đổi 1 miễn phí**.',
     tags: ['diem chet', 'ho sang', 'soc man hinh', 'bao hanh man hinh'],
   },
   {
@@ -522,15 +522,15 @@ export const FAQ_200_ITEMS: FaqItem[] = [
   {
     id: 'faq-070',
     topic: 'warranty',
-    q: 'Đổi trả trong 30 ngày có mất phí ship 2 chiều không?',
-    a: 'Nếu sản phẩm lỗi do nhà sản xuất hoặc giao nhầm/hỏng khi vận chuyển, ShopMini **chịu 100% chi phí vận chuyển 2 chiều** cho bạn.',
+    q: 'Hoàn hàng / đổi trả trong 7 ngày có mất phí ship 2 chiều không?',
+    a: 'Nếu sản phẩm lỗi kỹ thuật, hư hỏng vận chuyển, giao sai hoặc không đúng mô tả theo 6 điều kiện của ShopMini, shop **chịu 100% chi phí vận chuyển 2 chiều** cho bạn.',
     tags: ['phi ship doi tra', 'doi tra mat phi khong'],
   },
   {
     id: 'faq-071',
     topic: 'warranty',
-    q: 'Mua sản phẩm về nhưng đổi ý muốn đổi sang mẫu cao cấp hơn được không?',
-    a: 'Nếu sản phẩm còn **nguyên seal chưa kích hoạt/chưa mở hộp** trong vòng **7 ngày**, bạn được hỗ trợ đổi sang sản phẩm khác bằng hoặc cao tiền hơn (bù phần chênh lệch).',
+    q: 'Khách hàng đổi ý, không còn nhu cầu sử dụng thì có được hoàn hàng không?',
+    a: 'Theo chính sách thông thường tại ShopMini, trường hợp **khách hàng đổi ý, không còn nhu cầu sử dụng** sẽ **không đủ điều kiện hoàn hàng**. ShopMini chỉ xem xét hoàn hàng trong 7 ngày khi sản phẩm bị lỗi kỹ thuật, hư hỏng khi vận chuyển, giao sai, không đúng mô tả hoặc thiếu phụ kiện quan trọng.',
     tags: ['doi y', 'doi sang mau khac', 'bu chenh lech'],
   },
   {
@@ -544,14 +544,14 @@ export const FAQ_200_ITEMS: FaqItem[] = [
     id: 'faq-073',
     topic: 'warranty',
     q: 'Tai nghe bị lệch âm lượng 1 bên hoặc không sạc được có được đổi mới không?',
-    a: 'Có! Nếu phát sinh trong **30 ngày đầu**, shop **đổi mới 1 đổi 1 ngay lập tức**; sau 30 ngày sẽ được bảo hành chính hãng miễn phí đến hết **24 tháng**.',
+    a: 'Có! Nếu phát sinh lỗi kỹ thuật trong **7 ngày đầu**, shop hỗ trợ **hoàn hàng / đổi mới 1 đổi 1 ngay lập tức**; sau 7 ngày sẽ được bảo hành chính hãng miễn phí đến hết **24 tháng**.',
     tags: ['bao hanh tai nghe', 'lech ben', 'khong sac duoc'],
   },
   {
     id: 'faq-074',
     topic: 'warranty',
     q: 'Chuột gaming bị double-click hoặc bàn phím cơ bị liệt phím bảo hành thế nào?',
-    a: 'Lỗi double-click, lỗi switch, lỗi mạch LED hoặc mất kết nối không dây đều thuộc lỗi phần cứng của hãng — được **đổi mới trong 30 ngày** và **bảo hành 24 tháng** miễn phí.',
+    a: 'Lỗi double-click, lỗi switch, lỗi mạch LED hoặc mất kết nối không dây đều thuộc lỗi phần cứng của hãng — được **hoàn hàng / đổi mới trong 7 ngày đầu** và **bảo hành 24 tháng** miễn phí.',
     tags: ['double click', 'liet phim', 'bao hanh chuot', 'bao hanh ban phim'],
   },
   {
